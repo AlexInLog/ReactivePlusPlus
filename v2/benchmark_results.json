@@ -251522,6 +251522,1239 @@
             "medianAbsolutePercentError(elapsed)": 0.00203646129330617,
             "commit": "6bf82bc7",
             "commit_message": "rppgrpc tests: address SonarCloud findings in the client reactor tests (#777)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 1.8647487315292102,
+            "medianAbsolutePercentError(elapsed)": 0.00122239117846718,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable via pipe operator",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 1.86519347763037,
+            "medianAbsolutePercentError(elapsed)": 0.000705369618718414,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + immediate",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.310386473429952,
+            "medianAbsolutePercentError(elapsed)": 0.000495473806028766,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + current_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 3.44528603180769,
+            "medianAbsolutePercentError(elapsed)": 0.000626895442763617,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 33823.1153846154,
+            "medianAbsolutePercentError(elapsed)": 0.0412595630239912,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1000 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 54990.5263157895,
+            "medianAbsolutePercentError(elapsed)": 0.0163341854502015,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) create + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 121.300949076436,
+            "medianAbsolutePercentError(elapsed)": 0.00887415895530819,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) and just(1,2 immediate)create + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 148.684339525284,
+            "medianAbsolutePercentError(elapsed)": 0.00112410782942576,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "defer from array of 1 - defer + create + subscribe + immediate",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.310395913637649,
+            "medianAbsolutePercentError(elapsed)": 0.000860350128822975,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + immediate",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 59.663947462931596,
+            "medianAbsolutePercentError(elapsed)": 0.00149742715757034,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + current_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 34.188534436732496,
+            "medianAbsolutePercentError(elapsed)": 0.00117008136234871,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "immediate scheduler create worker + schedule",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.46628936418592204,
+            "medianAbsolutePercentError(elapsed)": 0.000528424082789349,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 4.661016949152541,
+            "medianAbsolutePercentError(elapsed)": 0.000732223618065796,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule + recursive schedule",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 61.0486987157632,
+            "medianAbsolutePercentError(elapsed)": 0.00202698992665014,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + merge() + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 175.600153846154,
+            "medianAbsolutePercentError(elapsed)": 0.00170920349968811,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + concat() + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 256.984822934233,
+            "medianAbsolutePercentError(elapsed)": 0.00932472990119826,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + merge_with(immediate_just(2)) + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 169.19524870081702,
+            "medianAbsolutePercentError(elapsed)": 0.00322310339585597,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + with_latest_from(immediate_just(2)) + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 148.399972329828,
+            "medianAbsolutePercentError(elapsed)": 0.000791040207308924,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1),immediate_just(1)) + switch_on_next() + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 363.811547998583,
+            "medianAbsolutePercentError(elapsed)": 0.00997526327034536,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + zip(immediate_just(2)) + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 210.523707734162,
+            "medianAbsolutePercentError(elapsed)": 0.00690214253425518,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(false)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.0,
+            "medianAbsolutePercentError(elapsed)": 0,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(true)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.31044470237048,
+            "medianAbsolutePercentError(elapsed)": 0.000736638143028798,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+map(v*2)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.310381114886489,
+            "medianAbsolutePercentError(elapsed)": 0.000474391768795126,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+scan(10, std::plus)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.31108693020149397,
+            "medianAbsolutePercentError(elapsed)": 0.00179898881649106,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+flat_map(immediate_just(v*2))+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 169.406518861681,
+            "medianAbsolutePercentError(elapsed)": 0.00527845239289324,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+buffer(2)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 17.7432215932498,
+            "medianAbsolutePercentError(elapsed)": 0.000840110135793193,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+window(2)+subscribe + subscsribe inner",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 1395.1527272727299,
+            "medianAbsolutePercentError(elapsed)": 0.00239160847697374,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.310421956725843,
+            "medianAbsolutePercentError(elapsed)": 0.000748988286471856,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take_last(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 19.2706146220103,
+            "medianAbsolutePercentError(elapsed)": 0.000736023240764538,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+filter(true)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.310498646558735,
+            "medianAbsolutePercentError(elapsed)": 0.00175700100857727,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+first()+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.31048801337364,
+            "medianAbsolutePercentError(elapsed)": 0.000829058529570037,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+last()+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.310575459902689,
+            "medianAbsolutePercentError(elapsed)": 0.0011468731220999,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+skip(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.313559204928219,
+            "medianAbsolutePercentError(elapsed)": 0.00231637662197978,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,1,2)+distinct_until_changed()+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.310632832825073,
+            "medianAbsolutePercentError(elapsed)": 0.0010460401468738,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2,3)+element_at(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.310402075963153,
+            "medianAbsolutePercentError(elapsed)": 0.000668879900009158,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Utility Operators",
+            "name": "immediate_just(1)+subscribe_on(immediate)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.310471737519369,
+            "medianAbsolutePercentError(elapsed)": 0.000712355730120443,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Aggregating Operators",
+            "name": "immediate_just+reduce(10, std::plus)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.31041762476351004,
+            "medianAbsolutePercentError(elapsed)": 0.00080926494809554,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_next(1), on_error())+on_error_resume_next(immediate_just(2)))+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 1023.2717584369401,
+            "medianAbsolutePercentError(elapsed)": 0.00342255116217687,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_error())+retry(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 135.31570457426,
+            "medianAbsolutePercentError(elapsed)": 0.014970286256649,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "publish_subject with 1 observer - on_next",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 15.041014365288799,
+            "medianAbsolutePercentError(elapsed)": 0.000743187382565766,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "subscribe 100 observers to publish_subject",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 17716.0461538462,
+            "medianAbsolutePercentError(elapsed)": 0.00152864894485946,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "100 on_next to 100 observers to publish_subject",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 19887.568627451,
+            "medianAbsolutePercentError(elapsed)": 0.000759133572464525,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 24.233464955577503,
+            "medianAbsolutePercentError(elapsed)": 0.000563679796736576,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample with immediate scheduler",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 19.5835002731743,
+            "medianAbsolutePercentError(elapsed)": 0.000698415329202642,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "mix operators with disposables and without disposables",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 1866.71245421245,
+            "medianAbsolutePercentError(elapsed)": 0.00527805350493492,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "single disposable and looooooong indentity chain",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 4746.2647058823495,
+            "medianAbsolutePercentError(elapsed)": 0.00172162182623837,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable",
+            "source": "rpp",
+            "median(elapsed)": 1.5568183534229898,
+            "medianAbsolutePercentError(elapsed)": 0.00177721756512047,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable",
+            "source": "rxcpp",
+            "median(elapsed)": 303.22779103685997,
+            "medianAbsolutePercentError(elapsed)": 0.00634814409126757,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable via pipe operator",
+            "source": "rpp",
+            "median(elapsed)": 1.5547603037309299,
+            "medianAbsolutePercentError(elapsed)": 0.000511116780673116,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable via pipe operator",
+            "source": "rxcpp",
+            "median(elapsed)": 304.456710563183,
+            "medianAbsolutePercentError(elapsed)": 0.00642433575794112,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + immediate",
+            "source": "rpp",
+            "median(elapsed)": 0.310572329107064,
+            "medianAbsolutePercentError(elapsed)": 0.000850907033767391,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + immediate",
+            "source": "rxcpp",
+            "median(elapsed)": 748.045485871813,
+            "medianAbsolutePercentError(elapsed)": 0.00458606793283982,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + current_thread",
+            "source": "rpp",
+            "median(elapsed)": 3.4421282678963396,
+            "medianAbsolutePercentError(elapsed)": 0.000346766705263081,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + current_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 1039.30020283976,
+            "medianAbsolutePercentError(elapsed)": 0.00559044037412549,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp",
+            "median(elapsed)": 35811.6060606061,
+            "medianAbsolutePercentError(elapsed)": 0.0235151316844068,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + as_blocking + subscribe + new_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 38330.193548387106,
+            "medianAbsolutePercentError(elapsed)": 0.026961103967889,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1000 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp",
+            "median(elapsed)": 57818.3157894737,
+            "medianAbsolutePercentError(elapsed)": 0.0228780249962903,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1000 - create + as_blocking + subscribe + new_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 48862.9090909091,
+            "medianAbsolutePercentError(elapsed)": 0.0267653861889245,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) create + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 115.395547945205,
+            "medianAbsolutePercentError(elapsed)": 0.00830767457238306,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) create + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2245.3813747228396,
+            "medianAbsolutePercentError(elapsed)": 0.00339783378875577,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) and just(1,2 immediate)create + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 137.528465662497,
+            "medianAbsolutePercentError(elapsed)": 0.00224891288114253,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) and just(1,2 immediate)create + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 3529.14678899083,
+            "medianAbsolutePercentError(elapsed)": 0.00120250231923002,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "defer from array of 1 - defer + create + subscribe + immediate",
+            "source": "rpp",
+            "median(elapsed)": 0.31056398416981895,
+            "medianAbsolutePercentError(elapsed)": 0.000352554722754645,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "defer from array of 1 - defer + create + subscribe + immediate",
+            "source": "rxcpp",
+            "median(elapsed)": 726.157632398754,
+            "medianAbsolutePercentError(elapsed)": 0.00252204671276149,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + immediate",
+            "source": "rpp",
+            "median(elapsed)": 59.671379531040905,
+            "medianAbsolutePercentError(elapsed)": 0.00099301970602878,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + immediate",
+            "source": "rxcpp",
+            "median(elapsed)": 2165.2969924812,
+            "medianAbsolutePercentError(elapsed)": 0.00241475303837339,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + current_thread",
+            "source": "rpp",
+            "median(elapsed)": 32.635315603241594,
+            "medianAbsolutePercentError(elapsed)": 0.000506894861294862,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + current_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 3010.88,
+            "medianAbsolutePercentError(elapsed)": 0.00156291991326654,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "immediate scheduler create worker + schedule",
+            "source": "rpp",
+            "median(elapsed)": 0.622200432715064,
+            "medianAbsolutePercentError(elapsed)": 0.00101512465862273,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "immediate scheduler create worker + schedule",
+            "source": "rxcpp",
+            "median(elapsed)": 267.488257660479,
+            "medianAbsolutePercentError(elapsed)": 0.00430364509140708,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule",
+            "source": "rpp",
+            "median(elapsed)": 4.9743509451150105,
+            "medianAbsolutePercentError(elapsed)": 0.000587965104565431,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule",
+            "source": "rxcpp",
+            "median(elapsed)": 374.55051767225996,
+            "medianAbsolutePercentError(elapsed)": 0.00662330844459406,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule + recursive schedule",
+            "source": "rpp",
+            "median(elapsed)": 61.428510456679504,
+            "medianAbsolutePercentError(elapsed)": 0.000564713640637356,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule + recursive schedule",
+            "source": "rxcpp",
+            "median(elapsed)": 842.6928746928751,
+            "medianAbsolutePercentError(elapsed)": 0.00595776350710146,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + merge() + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 160.128981641299,
+            "medianAbsolutePercentError(elapsed)": 0.0146147484962643,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + merge() + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 3421.09364548495,
+            "medianAbsolutePercentError(elapsed)": 0.0025914275507065,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + concat() + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 223.563457330416,
+            "medianAbsolutePercentError(elapsed)": 0.00492310006138011,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + concat() + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 3170.61988304094,
+            "medianAbsolutePercentError(elapsed)": 0.00297162547470507,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + merge_with(immediate_just(2)) + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 166.615300375469,
+            "medianAbsolutePercentError(elapsed)": 0.0182170405550396,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + merge_with(immediate_just(2)) + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 3701.33687943262,
+            "medianAbsolutePercentError(elapsed)": 0.0134376814918079,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + with_latest_from(immediate_just(2)) + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 130.81106629695,
+            "medianAbsolutePercentError(elapsed)": 0.0031207414489167,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1),immediate_just(1)) + switch_on_next() + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 467.408888888889,
+            "medianAbsolutePercentError(elapsed)": 0.00661657838490843,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1),immediate_just(1)) + switch_on_next() + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 3521.14052287582,
+            "medianAbsolutePercentError(elapsed)": 0.0016761369936514,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + zip(immediate_just(2)) + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 244.05070618198704,
+            "medianAbsolutePercentError(elapsed)": 0.0156340593248905,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + zip(immediate_just(2)) + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2118.5727440147302,
+            "medianAbsolutePercentError(elapsed)": 0.00317419937829691,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(false)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.0,
+            "medianAbsolutePercentError(elapsed)": 0,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(false)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 840.6903553299489,
+            "medianAbsolutePercentError(elapsed)": 0.0111165664269251,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(true)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310584987397343,
+            "medianAbsolutePercentError(elapsed)": 0.000396074863391589,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(true)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 864.943494423792,
+            "medianAbsolutePercentError(elapsed)": 0.0069173240978044,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+map(v*2)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310932753625584,
+            "medianAbsolutePercentError(elapsed)": 0.001670203831246,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+map(v*2)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 852.979411764706,
+            "medianAbsolutePercentError(elapsed)": 0.00607326734876956,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+scan(10, std::plus)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.31074254830286896,
+            "medianAbsolutePercentError(elapsed)": 0.00035763585448134,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+scan(10, std::plus)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 889.564637197665,
+            "medianAbsolutePercentError(elapsed)": 0.0100353485578711,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+flat_map(immediate_just(v*2))+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 153.830938697318,
+            "medianAbsolutePercentError(elapsed)": 0.0137005066799188,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+flat_map(immediate_just(v*2))+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2324.06108597285,
+            "medianAbsolutePercentError(elapsed)": 0.00429529067493166,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+buffer(2)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 13.3666295221312,
+            "medianAbsolutePercentError(elapsed)": 0.000672645293000061,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+buffer(2)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1524.62169680111,
+            "medianAbsolutePercentError(elapsed)": 0.00518854002539256,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+window(2)+subscribe + subscsribe inner",
+            "source": "rpp",
+            "median(elapsed)": 1302.10985277463,
+            "medianAbsolutePercentError(elapsed)": 0.00738128957551657,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+window(2)+subscribe + subscsribe inner",
+            "source": "rxcpp",
+            "median(elapsed)": 2414.81374722838,
+            "medianAbsolutePercentError(elapsed)": 0.0109738211770632,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310743890553134,
+            "medianAbsolutePercentError(elapsed)": 0.00083041041883642,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1070.92954990215,
+            "medianAbsolutePercentError(elapsed)": 0.00601838401764368,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take_last(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 18.025620567375903,
+            "medianAbsolutePercentError(elapsed)": 0.000376519141321464,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take_last(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1110.69061302682,
+            "medianAbsolutePercentError(elapsed)": 0.0076772681042337,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+filter(true)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310472727507755,
+            "medianAbsolutePercentError(elapsed)": 0.000894327886923741,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+filter(true)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 858.4579732914381,
+            "medianAbsolutePercentError(elapsed)": 0.00480594248076633,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+first()+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.31052873624667904,
+            "medianAbsolutePercentError(elapsed)": 0.000473057424254036,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+first()+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1252.9375,
+            "medianAbsolutePercentError(elapsed)": 0.00934669161730097,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+last()+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.31058608082974,
+            "medianAbsolutePercentError(elapsed)": 0.000711207725874544,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+last()+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 954.881130507066,
+            "medianAbsolutePercentError(elapsed)": 0.00600651739404826,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+skip(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.311076333333333,
+            "medianAbsolutePercentError(elapsed)": 0.00121252639517916,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+skip(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 997.617475728155,
+            "medianAbsolutePercentError(elapsed)": 0.00337493667431026,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,1,2)+distinct_until_changed()+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.31071216076740904,
+            "medianAbsolutePercentError(elapsed)": 0.00085457517104859,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,1,2)+distinct_until_changed()+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 904.028293545535,
+            "medianAbsolutePercentError(elapsed)": 0.0156764719747128,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2,3)+element_at(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310446462637731,
+            "medianAbsolutePercentError(elapsed)": 0.000692148267954182,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2,3)+element_at(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 848.8621200889551,
+            "medianAbsolutePercentError(elapsed)": 0.00230001968183517,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Utility Operators",
+            "name": "immediate_just(1)+subscribe_on(immediate)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310657734280216,
+            "medianAbsolutePercentError(elapsed)": 0.000801983533112491,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Utility Operators",
+            "name": "immediate_just(1)+subscribe_on(immediate)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2040.2265758092,
+            "medianAbsolutePercentError(elapsed)": 0.00290946460648781,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Aggregating Operators",
+            "name": "immediate_just+reduce(10, std::plus)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310481437095312,
+            "medianAbsolutePercentError(elapsed)": 0.000855592085660683,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Aggregating Operators",
+            "name": "immediate_just+reduce(10, std::plus)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 927.851717902351,
+            "medianAbsolutePercentError(elapsed)": 0.00246140924878146,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_next(1), on_error())+on_error_resume_next(immediate_just(2)))+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 995.4365924491769,
+            "medianAbsolutePercentError(elapsed)": 0.001619751608457,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_next(1), on_error())+on_error_resume_next(immediate_just(2)))+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2072.78884462151,
+            "medianAbsolutePercentError(elapsed)": 0.00237542053836449,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_error())+retry(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 110.565828402367,
+            "medianAbsolutePercentError(elapsed)": 0.00504834167305639,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_error())+retry(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 611.734499205087,
+            "medianAbsolutePercentError(elapsed)": 0.00177499807126585,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "publish_subject with 1 observer - on_next",
+            "source": "rpp",
+            "median(elapsed)": 14.8128130156616,
+            "medianAbsolutePercentError(elapsed)": 0.00145766284135834,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "publish_subject with 1 observer - on_next",
+            "source": "rxcpp",
+            "median(elapsed)": 34.8093462187054,
+            "medianAbsolutePercentError(elapsed)": 0.000660478342486504,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "subscribe 100 observers to publish_subject",
+            "source": "rpp",
+            "median(elapsed)": 17570.3333333333,
+            "medianAbsolutePercentError(elapsed)": 0.00199943317711134,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "subscribe 100 observers to publish_subject",
+            "source": "rxcpp",
+            "median(elapsed)": 202295.2,
+            "medianAbsolutePercentError(elapsed)": 0.00480930060490127,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "100 on_next to 100 observers to publish_subject",
+            "source": "rpp",
+            "median(elapsed)": 16819.7619047619,
+            "medianAbsolutePercentError(elapsed)": 0.000847539626658355,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "100 on_next to 100 observers to publish_subject",
+            "source": "rxcpp",
+            "median(elapsed)": 33094.315789473694,
+            "medianAbsolutePercentError(elapsed)": 0.00157024304267439,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample",
+            "source": "rpp",
+            "median(elapsed)": 13.368496280241299,
+            "medianAbsolutePercentError(elapsed)": 0.0012046090030212,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample",
+            "source": "rxcpp",
+            "median(elapsed)": 1408.29236739974,
+            "medianAbsolutePercentError(elapsed)": 0.00405667207148481,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample with immediate scheduler",
+            "source": "rpp",
+            "median(elapsed)": 5.58946917808219,
+            "medianAbsolutePercentError(elapsed)": 0.000324780787973642,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample with immediate scheduler",
+            "source": "rxcpp",
+            "median(elapsed)": 1370.2152406417101,
+            "medianAbsolutePercentError(elapsed)": 0.0041330661434344,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "mix operators with disposables and without disposables",
+            "source": "rpp",
+            "median(elapsed)": 1428.50201342282,
+            "medianAbsolutePercentError(elapsed)": 0.00475655670079327,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "mix operators with disposables and without disposables",
+            "source": "rxcpp",
+            "median(elapsed)": 6351.6686046511595,
+            "medianAbsolutePercentError(elapsed)": 0.00250005302738394,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "single disposable and looooooong indentity chain",
+            "source": "rpp",
+            "median(elapsed)": 1136.99705593719,
+            "medianAbsolutePercentError(elapsed)": 0.00185116349194686,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "single disposable and looooooong indentity chain",
+            "source": "rxcpp",
+            "median(elapsed)": 24122.8958333333,
+            "medianAbsolutePercentError(elapsed)": 0.000269360894042741,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
         }
     ],
     "ci-macos": [
@@ -503047,6 +504280,1239 @@
             "medianAbsolutePercentError(elapsed)": 0.0565636557756532,
             "commit": "6bf82bc7",
             "commit_message": "rppgrpc tests: address SonarCloud findings in the client reactor tests (#777)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 1.0034818340796299,
+            "medianAbsolutePercentError(elapsed)": 0.00406175553403654,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable via pipe operator",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 1.0103800487794499,
+            "medianAbsolutePercentError(elapsed)": 0.00891067240970112,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + immediate",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.337904315686118,
+            "medianAbsolutePercentError(elapsed)": 0.00878148226717471,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + current_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 4.16783382990824,
+            "medianAbsolutePercentError(elapsed)": 0.0200931720974698,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 45181.8181818182,
+            "medianAbsolutePercentError(elapsed)": 0.173841982446693,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1000 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 38612.25,
+            "medianAbsolutePercentError(elapsed)": 0.367522058378299,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) create + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 212.34970450377,
+            "medianAbsolutePercentError(elapsed)": 0.139776876936702,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) and just(1,2 immediate)create + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 220.431359649123,
+            "medianAbsolutePercentError(elapsed)": 0.0375619630269477,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "defer from array of 1 - defer + create + subscribe + immediate",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.344884537156254,
+            "medianAbsolutePercentError(elapsed)": 0.0160061641541052,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + immediate",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 63.4245786217196,
+            "medianAbsolutePercentError(elapsed)": 0.087890598807119,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + current_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 35.9736887538414,
+            "medianAbsolutePercentError(elapsed)": 0.0675118413167747,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "immediate scheduler create worker + schedule",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 1.53318607939221,
+            "medianAbsolutePercentError(elapsed)": 0.0302691739795987,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 7.10860460121235,
+            "medianAbsolutePercentError(elapsed)": 0.152061193452854,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule + recursive schedule",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 69.4300586004826,
+            "medianAbsolutePercentError(elapsed)": 0.0284545810612789,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + merge() + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 232.907064069467,
+            "medianAbsolutePercentError(elapsed)": 0.038351525772313,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + concat() + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 348.206176203451,
+            "medianAbsolutePercentError(elapsed)": 0.0174052242154248,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + merge_with(immediate_just(2)) + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 232.986,
+            "medianAbsolutePercentError(elapsed)": 0.0470845850746269,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + with_latest_from(immediate_just(2)) + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 294.724877681596,
+            "medianAbsolutePercentError(elapsed)": 0.312950816538838,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1),immediate_just(1)) + switch_on_next() + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 554.532051282051,
+            "medianAbsolutePercentError(elapsed)": 0.0332266929896677,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + zip(immediate_just(2)) + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 301.183644189383,
+            "medianAbsolutePercentError(elapsed)": 0.0328092326981575,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(false)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.0,
+            "medianAbsolutePercentError(elapsed)": 0,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(true)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.349254393646694,
+            "medianAbsolutePercentError(elapsed)": 0.0133754629734752,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+map(v*2)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 3.05136869782944,
+            "medianAbsolutePercentError(elapsed)": 0.0269846642076425,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+scan(10, std::plus)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.360705314863182,
+            "medianAbsolutePercentError(elapsed)": 0.0271181740241595,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+flat_map(immediate_just(v*2))+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 225.28526460751502,
+            "medianAbsolutePercentError(elapsed)": 0.0591919880703166,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+buffer(2)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 17.513173007896597,
+            "medianAbsolutePercentError(elapsed)": 0.0404432458448116,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+window(2)+subscribe + subscsribe inner",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 2323.08201058201,
+            "medianAbsolutePercentError(elapsed)": 0.163930341692446,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.497677934063254,
+            "medianAbsolutePercentError(elapsed)": 0.0280215378198949,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take_last(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.350300898957956,
+            "medianAbsolutePercentError(elapsed)": 0.0245922052751225,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+filter(true)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.490623247986583,
+            "medianAbsolutePercentError(elapsed)": 0.00943507459470723,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+first()+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.36234852251990596,
+            "medianAbsolutePercentError(elapsed)": 0.0638323234826077,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+last()+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 1.4777493749181698,
+            "medianAbsolutePercentError(elapsed)": 0.166845113076784,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+skip(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.358673430410608,
+            "medianAbsolutePercentError(elapsed)": 0.0385859927970281,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,1,2)+distinct_until_changed()+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.370969494825493,
+            "medianAbsolutePercentError(elapsed)": 0.0471069507568716,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2,3)+element_at(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.503054079776943,
+            "medianAbsolutePercentError(elapsed)": 0.312398661708356,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Utility Operators",
+            "name": "immediate_just(1)+subscribe_on(immediate)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 2.3231668961434297,
+            "medianAbsolutePercentError(elapsed)": 0.0453535195488517,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Aggregating Operators",
+            "name": "immediate_just+reduce(10, std::plus)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.366414568232699,
+            "medianAbsolutePercentError(elapsed)": 0.0133102013432749,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_next(1), on_error())+on_error_resume_next(immediate_just(2)))+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 3308.06896551724,
+            "medianAbsolutePercentError(elapsed)": 0.0566320180260858,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_error())+retry(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 199.18828545781,
+            "medianAbsolutePercentError(elapsed)": 0.0495054071954044,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "publish_subject with 1 observer - on_next",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 27.8785832035901,
+            "medianAbsolutePercentError(elapsed)": 0.121241580087374,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "subscribe 100 observers to publish_subject",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 23225.5862068966,
+            "medianAbsolutePercentError(elapsed)": 0.248844794993807,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "100 on_next to 100 observers to publish_subject",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 12773.2794117647,
+            "medianAbsolutePercentError(elapsed)": 0.043827084363904,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 30.937794533458998,
+            "medianAbsolutePercentError(elapsed)": 0.0612983451694304,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample with immediate scheduler",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 21.1947128835655,
+            "medianAbsolutePercentError(elapsed)": 0.220768030044497,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "mix operators with disposables and without disposables",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 2076.37523452158,
+            "medianAbsolutePercentError(elapsed)": 0.0273372610002241,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "single disposable and looooooong indentity chain",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 3954.9595375722497,
+            "medianAbsolutePercentError(elapsed)": 0.0298138753078932,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable",
+            "source": "rpp",
+            "median(elapsed)": 0.630983091274255,
+            "medianAbsolutePercentError(elapsed)": 0.0732349569760981,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable",
+            "source": "rxcpp",
+            "median(elapsed)": 716.2488954344619,
+            "medianAbsolutePercentError(elapsed)": 0.0707796848179158,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable via pipe operator",
+            "source": "rpp",
+            "median(elapsed)": 0.580607562861447,
+            "medianAbsolutePercentError(elapsed)": 0.0225960893951025,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable via pipe operator",
+            "source": "rxcpp",
+            "median(elapsed)": 898.692810457516,
+            "medianAbsolutePercentError(elapsed)": 0.0228640944885993,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + immediate",
+            "source": "rpp",
+            "median(elapsed)": 0.49607887239818205,
+            "medianAbsolutePercentError(elapsed)": 0.0164111605355368,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + immediate",
+            "source": "rxcpp",
+            "median(elapsed)": 1568.49939246659,
+            "medianAbsolutePercentError(elapsed)": 0.19886931250559,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + current_thread",
+            "source": "rpp",
+            "median(elapsed)": 4.6593452874736805,
+            "medianAbsolutePercentError(elapsed)": 0.0890510351642059,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + current_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 2375.9311531841704,
+            "medianAbsolutePercentError(elapsed)": 0.0255272276783436,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp",
+            "median(elapsed)": 47279.5,
+            "medianAbsolutePercentError(elapsed)": 0.0931676300578033,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + as_blocking + subscribe + new_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 41250.0,
+            "medianAbsolutePercentError(elapsed)": 0.278783110411749,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1000 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp",
+            "median(elapsed)": 52128.230769230795,
+            "medianAbsolutePercentError(elapsed)": 0.340519900378006,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1000 - create + as_blocking + subscribe + new_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 62835.76470588229,
+            "medianAbsolutePercentError(elapsed)": 0.0978925366832051,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) create + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 326.098102398854,
+            "medianAbsolutePercentError(elapsed)": 0.254559484558624,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) create + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 3424.5231316726,
+            "medianAbsolutePercentError(elapsed)": 0.283433432140141,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) and just(1,2 immediate)create + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 309.798887462559,
+            "medianAbsolutePercentError(elapsed)": 0.207405111708693,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) and just(1,2 immediate)create + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 4719.2,
+            "medianAbsolutePercentError(elapsed)": 0.137186282435781,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "defer from array of 1 - defer + create + subscribe + immediate",
+            "source": "rpp",
+            "median(elapsed)": 0.427171292737355,
+            "medianAbsolutePercentError(elapsed)": 0.0721091165564059,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "defer from array of 1 - defer + create + subscribe + immediate",
+            "source": "rxcpp",
+            "median(elapsed)": 972.6995475113121,
+            "medianAbsolutePercentError(elapsed)": 0.0992338862538689,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + immediate",
+            "source": "rpp",
+            "median(elapsed)": 91.4095008552325,
+            "medianAbsolutePercentError(elapsed)": 0.0704484179440894,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + immediate",
+            "source": "rxcpp",
+            "median(elapsed)": 3102.0408163265297,
+            "medianAbsolutePercentError(elapsed)": 0.136973237307121,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + current_thread",
+            "source": "rpp",
+            "median(elapsed)": 44.6539729354615,
+            "medianAbsolutePercentError(elapsed)": 0.140261085109932,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + current_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 4150.96376811594,
+            "medianAbsolutePercentError(elapsed)": 0.178576497284183,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "immediate scheduler create worker + schedule",
+            "source": "rpp",
+            "median(elapsed)": 0.7554459486525741,
+            "medianAbsolutePercentError(elapsed)": 0.133373764334557,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "immediate scheduler create worker + schedule",
+            "source": "rxcpp",
+            "median(elapsed)": 462.077059659091,
+            "medianAbsolutePercentError(elapsed)": 0.192119823040055,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule",
+            "source": "rpp",
+            "median(elapsed)": 4.8282579479983205,
+            "medianAbsolutePercentError(elapsed)": 0.0247395825132867,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule",
+            "source": "rxcpp",
+            "median(elapsed)": 580.304518664047,
+            "medianAbsolutePercentError(elapsed)": 0.0427733240872124,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule + recursive schedule",
+            "source": "rpp",
+            "median(elapsed)": 149.292585170341,
+            "medianAbsolutePercentError(elapsed)": 0.0226735107938526,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule + recursive schedule",
+            "source": "rxcpp",
+            "median(elapsed)": 1670.28632478632,
+            "medianAbsolutePercentError(elapsed)": 0.0112578895515812,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + merge() + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 279.78024868484,
+            "medianAbsolutePercentError(elapsed)": 0.0909644293781984,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + merge() + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 6851.02234636871,
+            "medianAbsolutePercentError(elapsed)": 0.0719089421228341,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + concat() + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 401.45833333333303,
+            "medianAbsolutePercentError(elapsed)": 0.0775526506899056,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + concat() + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 5168.12865497076,
+            "medianAbsolutePercentError(elapsed)": 0.255663707754542,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + merge_with(immediate_just(2)) + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 376.06771595900403,
+            "medianAbsolutePercentError(elapsed)": 0.00594232008610403,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + merge_with(immediate_just(2)) + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 4735.32388663968,
+            "medianAbsolutePercentError(elapsed)": 0.0627796709902413,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + with_latest_from(immediate_just(2)) + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 280.935174418605,
+            "medianAbsolutePercentError(elapsed)": 0.062830680213894,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1),immediate_just(1)) + switch_on_next() + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 925.918318794607,
+            "medianAbsolutePercentError(elapsed)": 0.0222373150112699,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1),immediate_just(1)) + switch_on_next() + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 7403.7,
+            "medianAbsolutePercentError(elapsed)": 0.0685608387645225,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + zip(immediate_just(2)) + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 434.45762711864404,
+            "medianAbsolutePercentError(elapsed)": 0.20664457946914,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + zip(immediate_just(2)) + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2545.75358851675,
+            "medianAbsolutePercentError(elapsed)": 0.0190062851690163,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(false)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.0,
+            "medianAbsolutePercentError(elapsed)": 0,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(false)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1141.05461767627,
+            "medianAbsolutePercentError(elapsed)": 0.0709388540263922,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(true)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.425955476247814,
+            "medianAbsolutePercentError(elapsed)": 0.0188170286214949,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(true)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1366.38830897704,
+            "medianAbsolutePercentError(elapsed)": 0.162902586293662,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+map(v*2)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 5.30742583611513,
+            "medianAbsolutePercentError(elapsed)": 0.138736037172382,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+map(v*2)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1283.50811843362,
+            "medianAbsolutePercentError(elapsed)": 0.183552623739642,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+scan(10, std::plus)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.9794405331224769,
+            "medianAbsolutePercentError(elapsed)": 0.0757926886879189,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+scan(10, std::plus)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1758.91875,
+            "medianAbsolutePercentError(elapsed)": 0.0892784346549627,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+flat_map(immediate_just(v*2))+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 383.26552795031097,
+            "medianAbsolutePercentError(elapsed)": 0.142683959867691,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+flat_map(immediate_just(v*2))+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 5159.79,
+            "medianAbsolutePercentError(elapsed)": 0.0476118334928285,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+buffer(2)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 34.7003799292546,
+            "medianAbsolutePercentError(elapsed)": 0.335982464113009,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+buffer(2)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1610.88977635783,
+            "medianAbsolutePercentError(elapsed)": 0.0940626397763578,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+window(2)+subscribe + subscsribe inner",
+            "source": "rpp",
+            "median(elapsed)": 2407.6764044943798,
+            "medianAbsolutePercentError(elapsed)": 0.140400012471638,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+window(2)+subscribe + subscsribe inner",
+            "source": "rxcpp",
+            "median(elapsed)": 5641.0635593220295,
+            "medianAbsolutePercentError(elapsed)": 0.125818279662365,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.51461038961039,
+            "medianAbsolutePercentError(elapsed)": 0.0839205830454016,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2631.2091346153798,
+            "medianAbsolutePercentError(elapsed)": 0.127161607388451,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take_last(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.7474289639306,
+            "medianAbsolutePercentError(elapsed)": 0.337310615247789,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take_last(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1979.26126126126,
+            "medianAbsolutePercentError(elapsed)": 0.179385301453827,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+filter(true)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.380358350122937,
+            "medianAbsolutePercentError(elapsed)": 0.0892651704147313,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+filter(true)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1680.03994293866,
+            "medianAbsolutePercentError(elapsed)": 0.206964539198284,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+first()+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.522555334465281,
+            "medianAbsolutePercentError(elapsed)": 0.0588900175873905,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+first()+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2398.13819095477,
+            "medianAbsolutePercentError(elapsed)": 0.352681083419222,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+last()+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.742011479933511,
+            "medianAbsolutePercentError(elapsed)": 0.155044820680987,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+last()+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1329.7829581993599,
+            "medianAbsolutePercentError(elapsed)": 0.219369424124803,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+skip(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.457036066214264,
+            "medianAbsolutePercentError(elapsed)": 0.114672358201077,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+skip(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1747.20436817473,
+            "medianAbsolutePercentError(elapsed)": 0.128057215348338,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,1,2)+distinct_until_changed()+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.697972595108413,
+            "medianAbsolutePercentError(elapsed)": 0.263558213054811,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,1,2)+distinct_until_changed()+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1284.50406504065,
+            "medianAbsolutePercentError(elapsed)": 0.120576056984704,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2,3)+element_at(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.498880840840791,
+            "medianAbsolutePercentError(elapsed)": 0.105896570444412,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2,3)+element_at(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2075.96103896104,
+            "medianAbsolutePercentError(elapsed)": 0.109670463212559,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Utility Operators",
+            "name": "immediate_just(1)+subscribe_on(immediate)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 2.43701392978253,
+            "medianAbsolutePercentError(elapsed)": 0.134644116984058,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Utility Operators",
+            "name": "immediate_just(1)+subscribe_on(immediate)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 4557.69230769231,
+            "medianAbsolutePercentError(elapsed)": 0.0341161579369128,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Aggregating Operators",
+            "name": "immediate_just+reduce(10, std::plus)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.393216938173829,
+            "medianAbsolutePercentError(elapsed)": 0.0524795209821249,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Aggregating Operators",
+            "name": "immediate_just+reduce(10, std::plus)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1263.11680911681,
+            "medianAbsolutePercentError(elapsed)": 0.122363827531587,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_next(1), on_error())+on_error_resume_next(immediate_just(2)))+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 4079.4999999999995,
+            "medianAbsolutePercentError(elapsed)": 0.0926637269312427,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_next(1), on_error())+on_error_resume_next(immediate_just(2)))+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 6128.02793296089,
+            "medianAbsolutePercentError(elapsed)": 0.315445360515665,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_error())+retry(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 268.99434472584204,
+            "medianAbsolutePercentError(elapsed)": 0.113854972039696,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_error())+retry(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1326.74772036474,
+            "medianAbsolutePercentError(elapsed)": 0.237417230334807,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "publish_subject with 1 observer - on_next",
+            "source": "rpp",
+            "median(elapsed)": 31.309173536866,
+            "medianAbsolutePercentError(elapsed)": 0.13494180488355,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "publish_subject with 1 observer - on_next",
+            "source": "rxcpp",
+            "median(elapsed)": 53.190653324252104,
+            "medianAbsolutePercentError(elapsed)": 0.100733371788424,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "subscribe 100 observers to publish_subject",
+            "source": "rpp",
+            "median(elapsed)": 22930.5555555556,
+            "medianAbsolutePercentError(elapsed)": 0.0959129828924156,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "subscribe 100 observers to publish_subject",
+            "source": "rxcpp",
+            "median(elapsed)": 144416.66666666698,
+            "medianAbsolutePercentError(elapsed)": 0.0595688914556349,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "100 on_next to 100 observers to publish_subject",
+            "source": "rpp",
+            "median(elapsed)": 13833.8607594937,
+            "medianAbsolutePercentError(elapsed)": 0.116921751761001,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "100 on_next to 100 observers to publish_subject",
+            "source": "rxcpp",
+            "median(elapsed)": 34732.3333333333,
+            "medianAbsolutePercentError(elapsed)": 0.0359055595437507,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample",
+            "source": "rpp",
+            "median(elapsed)": 11.3151653224576,
+            "medianAbsolutePercentError(elapsed)": 0.0287201635303002,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample",
+            "source": "rxcpp",
+            "median(elapsed)": 2477.6183074266,
+            "medianAbsolutePercentError(elapsed)": 0.123060471145384,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample with immediate scheduler",
+            "source": "rpp",
+            "median(elapsed)": 13.2146951393425,
+            "medianAbsolutePercentError(elapsed)": 0.0577213443651183,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample with immediate scheduler",
+            "source": "rxcpp",
+            "median(elapsed)": 2455.37873134328,
+            "medianAbsolutePercentError(elapsed)": 0.0929033965600197,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "mix operators with disposables and without disposables",
+            "source": "rpp",
+            "median(elapsed)": 2737.06004140787,
+            "medianAbsolutePercentError(elapsed)": 0.143557260339419,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "mix operators with disposables and without disposables",
+            "source": "rxcpp",
+            "median(elapsed)": 8456.36470588235,
+            "medianAbsolutePercentError(elapsed)": 0.399381706447727,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "single disposable and looooooong indentity chain",
+            "source": "rpp",
+            "median(elapsed)": 2489.91935483871,
+            "medianAbsolutePercentError(elapsed)": 0.0772269575587496,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "single disposable and looooooong indentity chain",
+            "source": "rxcpp",
+            "median(elapsed)": 20939.3043478261,
+            "medianAbsolutePercentError(elapsed)": 0.0969798546672216,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
         }
     ],
     "ci-ubuntu-clang": [
@@ -754572,6 +757038,1239 @@
             "medianAbsolutePercentError(elapsed)": 0.00225423306924645,
             "commit": "6bf82bc7",
             "commit_message": "rppgrpc tests: address SonarCloud findings in the client reactor tests (#777)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.5610733483739451,
+            "medianAbsolutePercentError(elapsed)": 0.00391497715388658,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable via pipe operator",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.559009452275427,
+            "medianAbsolutePercentError(elapsed)": 0.000545948219295134,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + immediate",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.279509563125591,
+            "medianAbsolutePercentError(elapsed)": 0.000619922256105305,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + current_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 2.51729322939407,
+            "medianAbsolutePercentError(elapsed)": 0.000354726450930779,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 33797.96875,
+            "medianAbsolutePercentError(elapsed)": 0.0124062793929991,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1000 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 37661.1724137931,
+            "medianAbsolutePercentError(elapsed)": 0.0101252312574703,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) create + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 234.680555555556,
+            "medianAbsolutePercentError(elapsed)": 0.00431309828658506,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) and just(1,2 immediate)create + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 288.444627644957,
+            "medianAbsolutePercentError(elapsed)": 0.000547164739845601,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "defer from array of 1 - defer + create + subscribe + immediate",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.279497875473533,
+            "medianAbsolutePercentError(elapsed)": 0.000697393249480264,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + immediate",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 40.7673396674584,
+            "medianAbsolutePercentError(elapsed)": 0.000473386114188219,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + current_thread",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 23.2025151336037,
+            "medianAbsolutePercentError(elapsed)": 0.00213763224670564,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "immediate scheduler create worker + schedule",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.559167454015689,
+            "medianAbsolutePercentError(elapsed)": 0.000813925911012376,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 2.74076610951867,
+            "medianAbsolutePercentError(elapsed)": 0.0190254755481716,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule + recursive schedule",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 45.1199617320411,
+            "medianAbsolutePercentError(elapsed)": 0.0048170710175746,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + merge() + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 293.48785367247797,
+            "medianAbsolutePercentError(elapsed)": 0.000359167348880414,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + concat() + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 444.033869602032,
+            "medianAbsolutePercentError(elapsed)": 0.000418900908084466,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + merge_with(immediate_just(2)) + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 291.792897727273,
+            "medianAbsolutePercentError(elapsed)": 0.000447796245443392,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + with_latest_from(immediate_just(2)) + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 269.258032624815,
+            "medianAbsolutePercentError(elapsed)": 0.000546206452879435,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1),immediate_just(1)) + switch_on_next() + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 648.467843631778,
+            "medianAbsolutePercentError(elapsed)": 0.000475818032154966,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + zip(immediate_just(2)) + subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 297.779178082192,
+            "medianAbsolutePercentError(elapsed)": 0.00437753134147387,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(false)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.0,
+            "medianAbsolutePercentError(elapsed)": 0,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(true)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.280717528508057,
+            "medianAbsolutePercentError(elapsed)": 0.00482556192166747,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+map(v*2)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.279449541732622,
+            "medianAbsolutePercentError(elapsed)": 0.000595243880018614,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+scan(10, std::plus)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.33622886788533,
+            "medianAbsolutePercentError(elapsed)": 0.0403367899007638,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+flat_map(immediate_just(v*2))+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 366.921903599756,
+            "medianAbsolutePercentError(elapsed)": 0.0290103187334741,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+buffer(2)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 14.4510517686943,
+            "medianAbsolutePercentError(elapsed)": 0.214639909610689,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+window(2)+subscribe + subscsribe inner",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 2311.16396761134,
+            "medianAbsolutePercentError(elapsed)": 0.089592321390107,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.279399053280822,
+            "medianAbsolutePercentError(elapsed)": 0.000358180905663975,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take_last(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.27967376899296803,
+            "medianAbsolutePercentError(elapsed)": 0.00112230169518733,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+filter(true)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.279734611833515,
+            "medianAbsolutePercentError(elapsed)": 0.00157539588643643,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+first()+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.282124673934021,
+            "medianAbsolutePercentError(elapsed)": 0.00953011318361699,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+last()+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.279782849022275,
+            "medianAbsolutePercentError(elapsed)": 0.0019051472273066,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+skip(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.279389207396118,
+            "medianAbsolutePercentError(elapsed)": 0.000427336841826764,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,1,2)+distinct_until_changed()+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.279536695937444,
+            "medianAbsolutePercentError(elapsed)": 0.00045608798843643,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2,3)+element_at(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.279373358173917,
+            "medianAbsolutePercentError(elapsed)": 0.000247682394151496,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Utility Operators",
+            "name": "immediate_just(1)+subscribe_on(immediate)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.279726864019018,
+            "medianAbsolutePercentError(elapsed)": 0.00130810015030567,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Aggregating Operators",
+            "name": "immediate_just+reduce(10, std::plus)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 0.28058336406646,
+            "medianAbsolutePercentError(elapsed)": 0.00182425496653872,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_next(1), on_error())+on_error_resume_next(immediate_just(2)))+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 1060.22088724584,
+            "medianAbsolutePercentError(elapsed)": 0.00535818013768518,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_error())+retry(1)+subscribe",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 248.42052451539303,
+            "medianAbsolutePercentError(elapsed)": 0.000743477191695394,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "publish_subject with 1 observer - on_next",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 43.0960496658626,
+            "medianAbsolutePercentError(elapsed)": 0.000799073478523754,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "subscribe 100 observers to publish_subject",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 39905.9285714286,
+            "medianAbsolutePercentError(elapsed)": 0.0771621351142623,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "100 on_next to 100 observers to publish_subject",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 16303.800000000001,
+            "medianAbsolutePercentError(elapsed)": 0.00217717102413102,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 17.4494263638492,
+            "medianAbsolutePercentError(elapsed)": 0.0129771817134846,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample with immediate scheduler",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 4.9730622385063095,
+            "medianAbsolutePercentError(elapsed)": 0.0112099312427939,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "mix operators with disposables and without disposables",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 2155.99054820416,
+            "medianAbsolutePercentError(elapsed)": 0.00122498637999529,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "single disposable and looooooong indentity chain",
+            "source": "rpp (Optimizations disabled)",
+            "median(elapsed)": 5815.38164251208,
+            "medianAbsolutePercentError(elapsed)": 0.0078121891348848,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable",
+            "source": "rpp",
+            "median(elapsed)": 1.65531162983218,
+            "medianAbsolutePercentError(elapsed)": 0.0129622677184118,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable",
+            "source": "rxcpp",
+            "median(elapsed)": 271.04007056451604,
+            "medianAbsolutePercentError(elapsed)": 0.00210722000914153,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable via pipe operator",
+            "source": "rpp",
+            "median(elapsed)": 1.5539459634879,
+            "medianAbsolutePercentError(elapsed)": 0.000325457462314016,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "General",
+            "name": "Subscribe empty callbacks to empty observable via pipe operator",
+            "source": "rxcpp",
+            "median(elapsed)": 268.575123152709,
+            "medianAbsolutePercentError(elapsed)": 0.00359232262061744,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + immediate",
+            "source": "rpp",
+            "median(elapsed)": 0.310684745627426,
+            "medianAbsolutePercentError(elapsed)": 0.000929404820423767,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + immediate",
+            "source": "rxcpp",
+            "median(elapsed)": 564.903893543618,
+            "medianAbsolutePercentError(elapsed)": 0.00274856423954548,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + current_thread",
+            "source": "rpp",
+            "median(elapsed)": 4.038960017925301,
+            "medianAbsolutePercentError(elapsed)": 0.000520719626970515,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + subscribe + current_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 793.253287197232,
+            "medianAbsolutePercentError(elapsed)": 0.00182199502001457,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp",
+            "median(elapsed)": 33728.269230769205,
+            "medianAbsolutePercentError(elapsed)": 0.0219275891887965,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1 - create + as_blocking + subscribe + new_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 37759.2692307692,
+            "medianAbsolutePercentError(elapsed)": 0.044630033401169,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1000 - create + as_blocking + subscribe + new_thread",
+            "source": "rpp",
+            "median(elapsed)": 39158.1481481481,
+            "medianAbsolutePercentError(elapsed)": 0.0213898087311141,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "from array of 1000 - create + as_blocking + subscribe + new_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 44362.375,
+            "medianAbsolutePercentError(elapsed)": 0.03798649356119,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) create + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 131.057570523892,
+            "medianAbsolutePercentError(elapsed)": 0.00629992060799791,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) create + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2345.81877729258,
+            "medianAbsolutePercentError(elapsed)": 0.0027804720576868,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) and just(1,2 immediate)create + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 149.433426183844,
+            "medianAbsolutePercentError(elapsed)": 0.000826312822314491,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "concat_as_source of just(1 immediate) and just(1,2 immediate)create + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 3691.05769230769,
+            "medianAbsolutePercentError(elapsed)": 0.0011751493288742,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "defer from array of 1 - defer + create + subscribe + immediate",
+            "source": "rpp",
+            "median(elapsed)": 0.31116457409217396,
+            "medianAbsolutePercentError(elapsed)": 0.0028827166089313,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "defer from array of 1 - defer + create + subscribe + immediate",
+            "source": "rxcpp",
+            "median(elapsed)": 780.384667571235,
+            "medianAbsolutePercentError(elapsed)": 0.00336297077919157,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + immediate",
+            "source": "rpp",
+            "median(elapsed)": 58.697962313759895,
+            "medianAbsolutePercentError(elapsed)": 0.000681690848940204,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + immediate",
+            "source": "rxcpp",
+            "median(elapsed)": 2217.2158859470496,
+            "medianAbsolutePercentError(elapsed)": 0.000464665277026807,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + current_thread",
+            "source": "rpp",
+            "median(elapsed)": 31.094272974694498,
+            "medianAbsolutePercentError(elapsed)": 0.000586229521883247,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Sources",
+            "name": "interval - interval + take(3) + subscribe + current_thread",
+            "source": "rxcpp",
+            "median(elapsed)": 3181.57458563536,
+            "medianAbsolutePercentError(elapsed)": 0.00128136945692855,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "immediate scheduler create worker + schedule",
+            "source": "rpp",
+            "median(elapsed)": 0.640189945211542,
+            "medianAbsolutePercentError(elapsed)": 0.00197581108249019,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "immediate scheduler create worker + schedule",
+            "source": "rxcpp",
+            "median(elapsed)": 279.668,
+            "medianAbsolutePercentError(elapsed)": 0.00182482977261377,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule",
+            "source": "rpp",
+            "median(elapsed)": 4.040326300898021,
+            "medianAbsolutePercentError(elapsed)": 0.000640129443552604,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule",
+            "source": "rxcpp",
+            "median(elapsed)": 391.04994610132997,
+            "medianAbsolutePercentError(elapsed)": 0.00198887771538819,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule + recursive schedule",
+            "source": "rpp",
+            "median(elapsed)": 57.1287900175033,
+            "medianAbsolutePercentError(elapsed)": 0.00837224902937672,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Schedulers",
+            "name": "current_thread scheduler create worker + schedule + recursive schedule",
+            "source": "rxcpp",
+            "median(elapsed)": 844.448109412711,
+            "medianAbsolutePercentError(elapsed)": 0.00329935094366403,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + merge() + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 159.85449203649299,
+            "medianAbsolutePercentError(elapsed)": 0.00282133458067422,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + merge() + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 3290.7999999999997,
+            "medianAbsolutePercentError(elapsed)": 0.00670052790493015,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + concat() + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 221.710163652024,
+            "medianAbsolutePercentError(elapsed)": 0.0019733682817331,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1), immediate_just(1)) + concat() + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 3211.29,
+            "medianAbsolutePercentError(elapsed)": 0.00614237847225448,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + merge_with(immediate_just(2)) + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 138.86572679989098,
+            "medianAbsolutePercentError(elapsed)": 0.00246381421887767,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + merge_with(immediate_just(2)) + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 3728.9452054794497,
+            "medianAbsolutePercentError(elapsed)": 0.000953345826853892,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + with_latest_from(immediate_just(2)) + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 143.269863395595,
+            "medianAbsolutePercentError(elapsed)": 0.00034194341976087,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1),immediate_just(1)) + switch_on_next() + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 384.428673578834,
+            "medianAbsolutePercentError(elapsed)": 0.000980058567935624,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(immediate_just(1),immediate_just(1)) + switch_on_next() + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 3376.76315789474,
+            "medianAbsolutePercentError(elapsed)": 0.00652513650766333,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + zip(immediate_just(2)) + subscribe",
+            "source": "rpp",
+            "median(elapsed)": 197.558009049774,
+            "medianAbsolutePercentError(elapsed)": 0.00342190153174135,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Combining Operators",
+            "name": "immediate_just(1) + zip(immediate_just(2)) + subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2269.46578366446,
+            "medianAbsolutePercentError(elapsed)": 0.00120153117347738,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(false)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.0,
+            "medianAbsolutePercentError(elapsed)": 0,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(false)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 846.6768982229399,
+            "medianAbsolutePercentError(elapsed)": 0.00235870369293615,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(true)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310480859625539,
+            "medianAbsolutePercentError(elapsed)": 0.000804694486921296,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Conditional Operators",
+            "name": "immediate_just+take_while(true)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 858.174920127796,
+            "medianAbsolutePercentError(elapsed)": 0.00121686834105851,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+map(v*2)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310468881306386,
+            "medianAbsolutePercentError(elapsed)": 0.000538455338093339,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+map(v*2)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 846.271323529412,
+            "medianAbsolutePercentError(elapsed)": 0.00213715496967266,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+scan(10, std::plus)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.622410350165134,
+            "medianAbsolutePercentError(elapsed)": 0.00164897201467792,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+scan(10, std::plus)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 966.026868178002,
+            "medianAbsolutePercentError(elapsed)": 0.00200283720380602,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+flat_map(immediate_just(v*2))+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 138.19571947772198,
+            "medianAbsolutePercentError(elapsed)": 0.00134259038252587,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+flat_map(immediate_just(v*2))+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2230.6763565891497,
+            "medianAbsolutePercentError(elapsed)": 0.00143379251583252,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+buffer(2)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 13.7129873378518,
+            "medianAbsolutePercentError(elapsed)": 0.00166749760352988,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+buffer(2)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1494.86401098901,
+            "medianAbsolutePercentError(elapsed)": 0.00270625518936643,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+window(2)+subscribe + subscsribe inner",
+            "source": "rpp",
+            "median(elapsed)": 895.9581689029201,
+            "medianAbsolutePercentError(elapsed)": 0.00235755825368902,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Transforming Operators",
+            "name": "immediate_just+window(2)+subscribe + subscsribe inner",
+            "source": "rxcpp",
+            "median(elapsed)": 2442.70673076923,
+            "medianAbsolutePercentError(elapsed)": 0.00209240169802873,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.31064891300780095,
+            "medianAbsolutePercentError(elapsed)": 0.000659309823492486,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1146.9381663113,
+            "medianAbsolutePercentError(elapsed)": 0.00190532850665025,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take_last(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310715263498521,
+            "medianAbsolutePercentError(elapsed)": 0.00100563825858781,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+take_last(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1185.74650698603,
+            "medianAbsolutePercentError(elapsed)": 0.00410347457527346,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+filter(true)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310716115285463,
+            "medianAbsolutePercentError(elapsed)": 0.000956714810615014,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just+filter(true)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 839.58353909465,
+            "medianAbsolutePercentError(elapsed)": 0.00478894301875081,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+first()+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310458446832717,
+            "medianAbsolutePercentError(elapsed)": 0.000816121356894711,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+first()+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1375.15315315315,
+            "medianAbsolutePercentError(elapsed)": 0.00166793284155526,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+last()+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.31047636194342004,
+            "medianAbsolutePercentError(elapsed)": 0.00050489975358181,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+last()+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1029.33175803403,
+            "medianAbsolutePercentError(elapsed)": 0.00117207242523327,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+skip(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.31046280385497,
+            "medianAbsolutePercentError(elapsed)": 0.000605080975526518,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2)+skip(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 1086.10501419111,
+            "medianAbsolutePercentError(elapsed)": 0.00273850000594829,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,1,2)+distinct_until_changed()+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.32673901821761003,
+            "medianAbsolutePercentError(elapsed)": 0.0271957140064409,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,1,2)+distinct_until_changed()+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 882.033649698016,
+            "medianAbsolutePercentError(elapsed)": 0.00559033241373555,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2,3)+element_at(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.310791497022544,
+            "medianAbsolutePercentError(elapsed)": 0.00170631240623462,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Filtering Operators",
+            "name": "immediate_just(1,2,3)+element_at(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 860.344102178813,
+            "medianAbsolutePercentError(elapsed)": 0.00219858552820328,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Utility Operators",
+            "name": "immediate_just(1)+subscribe_on(immediate)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.31045318574819003,
+            "medianAbsolutePercentError(elapsed)": 0.000412517508564405,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Utility Operators",
+            "name": "immediate_just(1)+subscribe_on(immediate)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2018.9940594059399,
+            "medianAbsolutePercentError(elapsed)": 0.00371088189561748,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Aggregating Operators",
+            "name": "immediate_just+reduce(10, std::plus)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 0.313173524718468,
+            "medianAbsolutePercentError(elapsed)": 0.00892238313550765,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Aggregating Operators",
+            "name": "immediate_just+reduce(10, std::plus)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 994.753875968992,
+            "medianAbsolutePercentError(elapsed)": 0.00206385344052318,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_next(1), on_error())+on_error_resume_next(immediate_just(2)))+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 1166.8340961098402,
+            "medianAbsolutePercentError(elapsed)": 0.00521877046746268,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_next(1), on_error())+on_error_resume_next(immediate_just(2)))+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 2180.1847133758,
+            "medianAbsolutePercentError(elapsed)": 0.0014166387179171,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_error())+retry(1)+subscribe",
+            "source": "rpp",
+            "median(elapsed)": 138.669849758085,
+            "medianAbsolutePercentError(elapsed)": 0.00104678000455963,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Error Handling Operators",
+            "name": "create(on_error())+retry(1)+subscribe",
+            "source": "rxcpp",
+            "median(elapsed)": 658.414507772021,
+            "medianAbsolutePercentError(elapsed)": 0.0032926224415442,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "publish_subject with 1 observer - on_next",
+            "source": "rpp",
+            "median(elapsed)": 19.7460064476401,
+            "medianAbsolutePercentError(elapsed)": 0.00168023622723661,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "publish_subject with 1 observer - on_next",
+            "source": "rxcpp",
+            "median(elapsed)": 54.0582631578947,
+            "medianAbsolutePercentError(elapsed)": 0.00122131926736127,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "subscribe 100 observers to publish_subject",
+            "source": "rpp",
+            "median(elapsed)": 17442.7096774194,
+            "medianAbsolutePercentError(elapsed)": 0.00212481061571331,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "subscribe 100 observers to publish_subject",
+            "source": "rxcpp",
+            "median(elapsed)": 206816.166666667,
+            "medianAbsolutePercentError(elapsed)": 0.00339305998670001,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "100 on_next to 100 observers to publish_subject",
+            "source": "rpp",
+            "median(elapsed)": 20218.9491525424,
+            "medianAbsolutePercentError(elapsed)": 0.000775029006276014,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Subjects",
+            "name": "100 on_next to 100 observers to publish_subject",
+            "source": "rxcpp",
+            "median(elapsed)": 46366.9545454545,
+            "medianAbsolutePercentError(elapsed)": 0.00113774191577261,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample",
+            "source": "rpp",
+            "median(elapsed)": 11.5142067090817,
+            "medianAbsolutePercentError(elapsed)": 0.00222025906438883,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample",
+            "source": "rxcpp",
+            "median(elapsed)": 1277.6400996264001,
+            "medianAbsolutePercentError(elapsed)": 0.00104937859169792,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample with immediate scheduler",
+            "source": "rpp",
+            "median(elapsed)": 5.8992361267131,
+            "medianAbsolutePercentError(elapsed)": 0.000396338808435317,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "basic sample with immediate scheduler",
+            "source": "rxcpp",
+            "median(elapsed)": 1320.1596452328201,
+            "medianAbsolutePercentError(elapsed)": 0.00131733239294607,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "mix operators with disposables and without disposables",
+            "source": "rpp",
+            "median(elapsed)": 1155.69836065574,
+            "medianAbsolutePercentError(elapsed)": 0.00221565672211221,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "mix operators with disposables and without disposables",
+            "source": "rxcpp",
+            "median(elapsed)": 6523.92896174863,
+            "medianAbsolutePercentError(elapsed)": 0.00376578521799245,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "single disposable and looooooong indentity chain",
+            "source": "rpp",
+            "median(elapsed)": 1250.8784067086,
+            "medianAbsolutePercentError(elapsed)": 0.00282365962568416,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
+        },
+        {
+            "title": "Scenarios",
+            "name": "single disposable and looooooong indentity chain",
+            "source": "rxcpp",
+            "median(elapsed)": 27725.9473684211,
+            "medianAbsolutePercentError(elapsed)": 0.00151080887720555,
+            "commit": "bcb23de5",
+            "commit_message": "Bump dawidd6/action-download-artifact from 20 to 28 (#778)"
         }
     ],
     "ci-windows": [
