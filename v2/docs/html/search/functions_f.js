@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['scan_0',['scan',['../group__transforming__operators.html#gad34415b9aeed2ad2446e7d54b6a4081c',1,'rpp::operators::scan(InitialValue &amp;&amp;initial_value, Fn &amp;&amp;accumulator)'],['../group__transforming__operators.html#gaced4a6e7bc0556b40b07d7efd97d7ee3',1,'rpp::operators::scan(Fn &amp;&amp;accumulator)']]],
+  ['scan_0',['scan',['../group__transforming__operators.html#gaf31c7c2738a8ce81801e219b943c9e8f',1,'rpp::operators::scan(InitialValue &amp;&amp;initial_value, Fn &amp;&amp;accumulator)'],['../group__transforming__operators.html#gaced4a6e7bc0556b40b07d7efd97d7ee3',1,'rpp::operators::scan(Fn &amp;&amp;accumulator)']]],
   ['set_5fupstream_1',['set_upstream',['../classrpp_1_1details_1_1observer__impl.html#a3ae7822fe5f962a69ee190af8ff8f0e2',1,'rpp::details::observer_impl']]],
   ['share_2',['share',['../group__connectable__operators.html#ga138dbb6cd4802c55ce46fcbaab0ff231',1,'rpp::operators']]],
   ['skip_3',['skip',['../group__filtering__operators.html#ga8e20aec530e08ba64004c10b7732593c',1,'rpp::operators']]],

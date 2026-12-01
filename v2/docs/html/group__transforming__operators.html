@@ -150,11 +150,11 @@ requires ( (!utils::is_not_template_callable&lt;KeySelector&gt; || !std::same_as
 requires (!utils::is_not_template_callable&lt;Fn&gt; || !std::same_as&lt;void, std::invoke_result_t&lt;Fn, <a class="el" href="structrpp_1_1utils_1_1convertible__to__any.html">rpp::utils::convertible_to_any</a>&gt;&gt;)</td></tr>
 <tr class="memitem:ga1291dba2d973d4ba1061c9e0e202cb3f template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ga1291dba2d973d4ba1061c9e0e202cb3f">rpp::operators::map</a> (Fn &amp;&amp;callable)</td></tr>
 <tr class="memdesc:ga1291dba2d973d4ba1061c9e0e202cb3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transforms the items emitted by an Observable via applying a function to each item and emitting result.  <br /></td></tr>
-<tr class="memitem:gad34415b9aeed2ad2446e7d54b6a4081c" id="r_gad34415b9aeed2ad2446e7d54b6a4081c"><td class="memTemplParams" colspan="2">template&lt;typename InitialValue, typename Fn&gt; <br />
+<tr class="memitem:gaf31c7c2738a8ce81801e219b943c9e8f" id="r_gaf31c7c2738a8ce81801e219b943c9e8f"><td class="memTemplParams" colspan="2">template&lt;typename InitialValue, typename Fn&gt; <br />
 requires (!utils::is_not_template_callable&lt;Fn&gt; || std::same_as&lt;std::decay_t&lt;InitialValue&gt;, std::invoke_result_t&lt;Fn, std::decay_t<br class="typebreak" />
-&lt;InitialValue&gt; &amp;&amp;, <a class="el" href="structrpp_1_1utils_1_1convertible__to__any.html">rpp::utils::convertible_to_any</a>&gt;&gt;)</td></tr>
-<tr class="memitem:gad34415b9aeed2ad2446e7d54b6a4081c template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#gad34415b9aeed2ad2446e7d54b6a4081c">rpp::operators::scan</a> (InitialValue &amp;&amp;initial_value, Fn &amp;&amp;accumulator)</td></tr>
-<tr class="memdesc:gad34415b9aeed2ad2446e7d54b6a4081c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply accumulator function for each emission from observable and result of accumulator from previous step and emit (and cache) resulting value.  <br /></td></tr>
+&lt;InitialValue&gt;&amp;&amp;, <a class="el" href="structrpp_1_1utils_1_1convertible__to__any.html">rpp::utils::convertible_to_any</a>&gt;&gt;)</td></tr>
+<tr class="memitem:gaf31c7c2738a8ce81801e219b943c9e8f template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#gaf31c7c2738a8ce81801e219b943c9e8f">rpp::operators::scan</a> (InitialValue &amp;&amp;initial_value, Fn &amp;&amp;accumulator)</td></tr>
+<tr class="memdesc:gaf31c7c2738a8ce81801e219b943c9e8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply accumulator function for each emission from observable and result of accumulator from previous step and emit (and cache) resulting value.  <br /></td></tr>
 <tr class="memitem:gaced4a6e7bc0556b40b07d7efd97d7ee3" id="r_gaced4a6e7bc0556b40b07d7efd97d7ee3"><td class="memTemplParams" colspan="2">template&lt;typename Fn&gt; </td></tr>
 <tr class="memitem:gaced4a6e7bc0556b40b07d7efd97d7ee3 template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#gaced4a6e7bc0556b40b07d7efd97d7ee3">rpp::operators::scan</a> (Fn &amp;&amp;accumulator)</td></tr>
 <tr class="memdesc:gaced4a6e7bc0556b40b07d7efd97d7ee3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply accumulator function for each emission from observable and result of accumulator from previous step and emit (and cache) resulting value.  <br /></td></tr>
@@ -440,7 +440,7 @@ template&lt;typename Fn&gt; </div>
 </dl>
 <dl class="section note"><dt>Note</dt><dd><span class="tt">#include &lt;<a class="el" href="scan_8hpp_source.html">rpp/operators/scan.hpp</a>&gt;</span></dd></dl>
 <dl class="section user"><dt>Example</dt><dd><div class="fragment"><div class="line">    <a class="code hl_function" href="group__creational__operators.html#ga1edf47f176050dd414e28a1c0616b7c0">rpp::source::just</a>(1, 2, 3)</div>
-<div class="line">        | <a class="code hl_function" href="#gad34415b9aeed2ad2446e7d54b6a4081c">rpp::operators::scan</a>(std::plus&lt;int&gt;{})</div>
+<div class="line">        | <a class="code hl_function" href="#gaf31c7c2738a8ce81801e219b943c9e8f">rpp::operators::scan</a>(std::plus&lt;int&gt;{})</div>
 <div class="line">        | <a class="code hl_function" href="group__utility__operators.html#ga149309d4b2e0f1201f1ab42597ace8ac">rpp::operators::subscribe</a>([](<span class="keywordtype">int</span> v) { std::cout &lt;&lt; v &lt;&lt; std::endl; });</div>
 <div class="line">    <span class="comment">// Output: 1 3 6</span></div>
 </div><!-- fragment --></dd></dl>
@@ -448,15 +448,15 @@ template&lt;typename Fn&gt; </div>
 
 </div>
 </div>
-<a id="gad34415b9aeed2ad2446e7d54b6a4081c" name="gad34415b9aeed2ad2446e7d54b6a4081c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad34415b9aeed2ad2446e7d54b6a4081c">&#9670;&#160;</a></span>scan() <span class="overload">[2/2]</span></h2>
+<a id="gaf31c7c2738a8ce81801e219b943c9e8f" name="gaf31c7c2738a8ce81801e219b943c9e8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf31c7c2738a8ce81801e219b943c9e8f">&#9670;&#160;</a></span>scan() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
 template&lt;typename InitialValue, typename Fn&gt; <br />
 requires (!utils::is_not_template_callable&lt;Fn&gt; || std::same_as&lt;std::decay_t&lt;InitialValue&gt;, std::invoke_result_t&lt;Fn, std::decay_t<br class="typebreak" />
-&lt;InitialValue&gt; &amp;&amp;, <a class="el" href="structrpp_1_1utils_1_1convertible__to__any.html">rpp::utils::convertible_to_any</a>&gt;&gt;)</div>
+&lt;InitialValue&gt;&amp;&amp;, <a class="el" href="structrpp_1_1utils_1_1convertible__to__any.html">rpp::utils::convertible_to_any</a>&gt;&gt;)</div>
       <table class="memname">
         <tr>
           <td class="memname">auto rpp::operators::scan </td>
@@ -490,11 +490,11 @@ requires (!utils::is_not_template_callable&lt;Fn&gt; || std::same_as&lt;std::dec
 </dl>
 <dl class="section note"><dt>Note</dt><dd><span class="tt">#include &lt;<a class="el" href="scan_8hpp_source.html">rpp/operators/scan.hpp</a>&gt;</span></dd></dl>
 <dl class="section user"><dt>Example</dt><dd><div class="fragment"><div class="line">    <a class="code hl_function" href="group__creational__operators.html#ga1edf47f176050dd414e28a1c0616b7c0">rpp::source::just</a>(1, 2, 3)</div>
-<div class="line">        | <a class="code hl_function" href="#gad34415b9aeed2ad2446e7d54b6a4081c">rpp::operators::scan</a>(10, std::plus&lt;int&gt;{})</div>
+<div class="line">        | <a class="code hl_function" href="#gaf31c7c2738a8ce81801e219b943c9e8f">rpp::operators::scan</a>(10, std::plus&lt;int&gt;{})</div>
 <div class="line">        | <a class="code hl_function" href="group__utility__operators.html#ga149309d4b2e0f1201f1ab42597ace8ac">rpp::operators::subscribe</a>([](<span class="keywordtype">int</span> v) { std::cout &lt;&lt; v &lt;&lt; std::endl; });</div>
 <div class="line">    <span class="comment">// Output: 10 11 13 16</span></div>
 </div><!-- fragment --> <div class="fragment"><div class="line">    <a class="code hl_function" href="group__creational__operators.html#ga1edf47f176050dd414e28a1c0616b7c0">rpp::source::just</a>(1, 2, 3)</div>
-<div class="line">        | <a class="code hl_function" href="#gad34415b9aeed2ad2446e7d54b6a4081c">rpp::operators::scan</a>(std::vector&lt;int&gt;{}, [](std::vector&lt;int&gt;&amp;&amp; seed, <span class="keywordtype">int</span> new_value) {</div>
+<div class="line">        | <a class="code hl_function" href="#gaf31c7c2738a8ce81801e219b943c9e8f">rpp::operators::scan</a>(std::vector&lt;int&gt;{}, [](std::vector&lt;int&gt;&amp;&amp; seed, <span class="keywordtype">int</span> new_value) {</div>
 <div class="line">              seed.push_back(new_value);</div>
 <div class="line">              <span class="keywordflow">return</span> std::move(seed);</div>
 <div class="line">          })</div>

@@ -164,10 +164,10 @@ void&#160;</td><td class="memItemRight"><b>dispose</b> () const noexcept</td></t
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a677053a7d4cc81ab26dc7f740a6595e6" id="r_a677053a7d4cc81ab26dc7f740a6595e6"><td class="memTemplParams" colspan="2">template&lt;std::derived_from&lt; TDisposable &gt; TTarget = TDefaultMake, typename... TArgs&gt; <br />
-requires (std::constructible_from&lt;TTarget, TArgs &amp;&amp; ...&gt;)</td></tr>
-<tr class="memitem:a677053a7d4cc81ab26dc7f740a6595e6 template"><td class="memItemLeft">static disposable_wrapper_impl&#160;</td><td class="memItemRight"><a class="el" href="#a677053a7d4cc81ab26dc7f740a6595e6">make</a> (TArgs &amp;&amp;... args)</td></tr>
-<tr class="memdesc:a677053a7d4cc81ab26dc7f740a6595e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Main way to create <a class="el" href="group__disposables.html#ga9608d63c61b7da884b7f975dfa949d3c" title="Wrapper to keep &quot;simple&quot; disposable. Specialization of rpp::disposable_wrapper_impl.">disposable_wrapper</a>. Passed <span class="tt">TTarget</span> type can be any type derived from <span class="tt">TDisposable</span>.  <br /></td></tr>
+<tr class="memitem:ab68a7b015e54b75250197a35588b3caf" id="r_ab68a7b015e54b75250197a35588b3caf"><td class="memTemplParams" colspan="2">template&lt;std::derived_from&lt; TDisposable &gt; TTarget = TDefaultMake, typename... TArgs&gt; <br />
+requires (std::constructible_from&lt;TTarget, TArgs&amp;&amp;...&gt;)</td></tr>
+<tr class="memitem:ab68a7b015e54b75250197a35588b3caf template"><td class="memItemLeft">static disposable_wrapper_impl&#160;</td><td class="memItemRight"><a class="el" href="#ab68a7b015e54b75250197a35588b3caf">make</a> (TArgs &amp;&amp;... args)</td></tr>
+<tr class="memdesc:ab68a7b015e54b75250197a35588b3caf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Main way to create <a class="el" href="group__disposables.html#ga9608d63c61b7da884b7f975dfa949d3c" title="Wrapper to keep &quot;simple&quot; disposable. Specialization of rpp::disposable_wrapper_impl.">disposable_wrapper</a>. Passed <span class="tt">TTarget</span> type can be any type derived from <span class="tt">TDisposable</span>.  <br /></td></tr>
 <tr class="memitem:ac80a18753f28c349713dca275a23a085" id="r_ac80a18753f28c349713dca275a23a085"><td class="memItemLeft"><a id="ac80a18753f28c349713dca275a23a085" name="ac80a18753f28c349713dca275a23a085"></a>
 static disposable_wrapper_impl&#160;</td><td class="memItemRight"><b>empty</b> ()</td></tr>
 <tr class="memdesc:ac80a18753f28c349713dca275a23a085"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates <a class="el" href="group__disposables.html#ga9608d63c61b7da884b7f975dfa949d3c" title="Wrapper to keep &quot;simple&quot; disposable. Specialization of rpp::disposable_wrapper_impl.">disposable_wrapper</a> which behaves like disposed disposable. <br /></td></tr>
@@ -200,9 +200,9 @@ class rpp::disposable_wrapper_impl&lt; TDisposable &gt;</div><p>Main RPP wrapper
 <li><a class="el" href="group__disposables.html#ga9608d63c61b7da884b7f975dfa949d3c" title="Wrapper to keep &quot;simple&quot; disposable. Specialization of rpp::disposable_wrapper_impl.">disposable_wrapper</a> can be strong or weak (same as std::shared_ptr). weak disposable is important, for example, when it keeps observer and this observer should keep this disposable at the same time.</li>
 <li><a class="el" href="group__disposables.html#ga9608d63c61b7da884b7f975dfa949d3c" title="Wrapper to keep &quot;simple&quot; disposable. Specialization of rpp::disposable_wrapper_impl.">disposable_wrapper</a> has popluar methods to work with disposable: <span class="tt">dispose()</span>, <span class="tt">is_disposed()</span> and <span class="tt">add()</span>/<span class="tt">remove()</span>/<span class="tt">clear()</span> (for <span class="tt"><a class="el" href="structrpp_1_1interface__composite__disposable.html">interface_composite_disposable</a></span>).</li>
 </ul>
-<p>To construct wrapper you have to use <span class="tt"><a class="el" href="#a677053a7d4cc81ab26dc7f740a6595e6" title="Main way to create disposable_wrapper. Passed TTarget type can be any type derived from TDisposable.">make</a></span> method: </p><div class="fragment"><div class="line"><span class="keyword">auto</span> d = <a class="code hl_function" href="#a677053a7d4cc81ab26dc7f740a6595e6">rpp::disposable_wrapper::make&lt;SomeSpecificDisposableType&gt;</a>(some_arguments, to_construct_it);</div>
-<div class="ttc" id="aclassrpp_1_1disposable__wrapper__impl_html_a677053a7d4cc81ab26dc7f740a6595e6"><div class="ttname"><a href="#a677053a7d4cc81ab26dc7f740a6595e6">rpp::disposable_wrapper_impl&lt; interface_disposable &gt;::make</a></div><div class="ttdeci">static disposable_wrapper_impl make(TArgs &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> disposable_wrapper.hpp:164</div></div>
-</div><!-- fragment --><p>To achieve desired performance RPP is avoiding to returning disposable by default. So, it is why <span class="tt">subscribe</span> method is not returning anything by default. If you want to attach disposable to observer you can use overloading method accepting disposable as first argument like this: </p><div class="fragment"><div class="line"><span class="keyword">auto</span> d = <a class="code hl_function" href="#a677053a7d4cc81ab26dc7f740a6595e6">rpp::composite_disposable_wrapper::make</a>();</div>
+<p>To construct wrapper you have to use <span class="tt"><a class="el" href="#ab68a7b015e54b75250197a35588b3caf" title="Main way to create disposable_wrapper. Passed TTarget type can be any type derived from TDisposable.">make</a></span> method: </p><div class="fragment"><div class="line"><span class="keyword">auto</span> d = <a class="code hl_function" href="#ab68a7b015e54b75250197a35588b3caf">rpp::disposable_wrapper::make&lt;SomeSpecificDisposableType&gt;</a>(some_arguments, to_construct_it);</div>
+<div class="ttc" id="aclassrpp_1_1disposable__wrapper__impl_html_ab68a7b015e54b75250197a35588b3caf"><div class="ttname"><a href="#ab68a7b015e54b75250197a35588b3caf">rpp::disposable_wrapper_impl&lt; interface_disposable &gt;::make</a></div><div class="ttdeci">static disposable_wrapper_impl make(TArgs &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> disposable_wrapper.hpp:164</div></div>
+</div><!-- fragment --><p>To achieve desired performance RPP is avoiding to returning disposable by default. So, it is why <span class="tt">subscribe</span> method is not returning anything by default. If you want to attach disposable to observer you can use overloading method accepting disposable as first argument like this: </p><div class="fragment"><div class="line"><span class="keyword">auto</span> d = <a class="code hl_function" href="#ab68a7b015e54b75250197a35588b3caf">rpp::composite_disposable_wrapper::make</a>();</div>
 <div class="line"><a class="code hl_class" href="classrpp_1_1observable.html">observable</a>.<a class="code hl_function" href="classrpp_1_1observable.html#a193b0e08c516912c04afd8379ec27182">subscribe</a>(d, [](<span class="keywordtype">int</span> v){});</div>
 <div class="ttc" id="aclassrpp_1_1observable_html"><div class="ttname"><a href="classrpp_1_1observable.html">rpp::observable</a></div><div class="ttdoc">Base class for any observable used in RPP. It handles core callbacks of observable.</div><div class="ttdef"><b>Definition</b> observable.hpp:38</div></div>
 <div class="ttc" id="aclassrpp_1_1observable_html_a193b0e08c516912c04afd8379ec27182"><div class="ttname"><a href="classrpp_1_1observable.html#a193b0e08c516912c04afd8379ec27182">rpp::observable::subscribe</a></div><div class="ttdeci">void subscribe(observer&lt; Type, ObserverStrategy &gt; &amp;&amp;observer) const</div><div class="ttdoc">Subscribes passed observer to emissions from this observable.</div><div class="ttdef"><b>Definition</b> observable.hpp:58</div></div>
@@ -214,8 +214,8 @@ class rpp::disposable_wrapper_impl&lt; TDisposable &gt;</div><p>Main RPP wrapper
 </ul>
 </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a677053a7d4cc81ab26dc7f740a6595e6" name="a677053a7d4cc81ab26dc7f740a6595e6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a677053a7d4cc81ab26dc7f740a6595e6">&#9670;&#160;</a></span>make()</h2>
+<a id="ab68a7b015e54b75250197a35588b3caf" name="ab68a7b015e54b75250197a35588b3caf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab68a7b015e54b75250197a35588b3caf">&#9670;&#160;</a></span>make()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -223,7 +223,7 @@ class rpp::disposable_wrapper_impl&lt; TDisposable &gt;</div><p>Main RPP wrapper
 template&lt;<a class="el" href="conceptrpp_1_1constraint_1_1decayed__type.html">rpp::constraint::decayed_type</a> TDisposable&gt; </div>
 <div class="memtemplate">
 template&lt;std::derived_from&lt; TDisposable &gt; TTarget = TDefaultMake, typename... TArgs&gt; <br />
-requires (std::constructible_from&lt;TTarget, TArgs &amp;&amp; ...&gt;)</div>
+requires (std::constructible_from&lt;TTarget, TArgs&amp;&amp;...&gt;)</div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -244,7 +244,7 @@ requires (std::constructible_from&lt;TTarget, TArgs &amp;&amp; ...&gt;)</div>
 
 <p>Main way to create <a class="el" href="group__disposables.html#ga9608d63c61b7da884b7f975dfa949d3c" title="Wrapper to keep &quot;simple&quot; disposable. Specialization of rpp::disposable_wrapper_impl.">disposable_wrapper</a>. Passed <span class="tt">TTarget</span> type can be any type derived from <span class="tt">TDisposable</span>. </p>
 <dl class="section user"><dt>Example:</dt><dd></dd></dl>
-<div class="fragment"><div class="line"><a class="code hl_function" href="#a677053a7d4cc81ab26dc7f740a6595e6">rpp::disposable_wrapper&lt;rpp::interface_composite_disposable&gt;::make&lt;rpp::composite_disposable&gt;</a>();</div>
+<div class="fragment"><div class="line"><a class="code hl_function" href="#ab68a7b015e54b75250197a35588b3caf">rpp::disposable_wrapper&lt;rpp::interface_composite_disposable&gt;::make&lt;rpp::composite_disposable&gt;</a>();</div>
 </div><!-- fragment --> 
 </div>
 </div>

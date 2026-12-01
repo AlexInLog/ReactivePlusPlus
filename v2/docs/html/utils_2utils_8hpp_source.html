@@ -232,14 +232,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('utils_2utils_8
 <div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="structrpp_1_1utils_1_1static__mem__fn.html">   95</a></span>    <span class="keyword">struct</span> <a class="code hl_struct" href="structrpp_1_1utils_1_1static__mem__fn.html">static_mem_fn</a></div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    {</div>
 <div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>        <span class="keyword">template</span>&lt;<span class="keyword">typename</span> TT&gt;</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>            <span class="keyword">requires</span> (Inverse == <span class="keyword">false</span> &amp;&amp; std::invocable&lt;<span class="keyword">decltype</span>(Fn), TT &amp;&amp;&gt;)</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>            <span class="keyword">requires</span> (Inverse == <span class="keyword">false</span> &amp;&amp; std::invocable&lt;<span class="keyword">decltype</span>(Fn), TT&amp;&amp;&gt;)</div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        <span class="keyword">auto</span> <span class="keyword">operator</span>()(TT&amp;&amp; d) <span class="keyword">const</span></div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>        {</div>
 <div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>            <span class="keywordflow">return</span> (std::forward&lt;TT&gt;(d).*Fn)();</div>
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        }</div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>        <span class="keyword">template</span>&lt;<span class="keyword">typename</span> TT&gt;</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>            <span class="keyword">requires</span> (Inverse == <span class="keyword">true</span> &amp;&amp; std::invocable&lt;<span class="keyword">decltype</span>(Fn), TT &amp;&amp;&gt;)</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>            <span class="keyword">requires</span> (Inverse == <span class="keyword">true</span> &amp;&amp; std::invocable&lt;<span class="keyword">decltype</span>(Fn), TT&amp;&amp;&gt;)</div>
 <div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>        <span class="keyword">auto</span> <span class="keyword">operator</span>()(TT&amp;&amp; d) <span class="keyword">const</span></div>
 <div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>        {</div>
 <div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>            <span class="keywordflow">return</span> !(std::forward&lt;TT&gt;(d).*Fn)();</div>

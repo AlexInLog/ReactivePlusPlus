@@ -143,11 +143,11 @@ using&#160;</td><td class="memItemRight"><b>optimal_disposables_strategy</b> = t
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a2d2766dd422f4541f612551531b96066" id="r_a2d2766dd422f4541f612551531b96066"><td class="memTemplParams" colspan="2"><a id="a2d2766dd422f4541f612551531b96066" name="a2d2766dd422f4541f612551531b96066"></a>
+<tr class="memitem:ac5cd7b0014c01ada1cc20ff24dc69e94" id="r_ac5cd7b0014c01ada1cc20ff24dc69e94"><td class="memTemplParams" colspan="2"><a id="ac5cd7b0014c01ada1cc20ff24dc69e94" name="ac5cd7b0014c01ada1cc20ff24dc69e94"></a>
 template&lt;typename... Args&gt; <br />
 requires (!constraint::variadic_decayed_same_as&lt;observable&lt;Type, Strategy&gt;, Args...&gt; &amp;&amp; constraint::is_constructible_from<br class="typebreak" />
-&lt;Strategy, Args &amp;&amp; ...&gt;)</td></tr>
-<tr class="memitem:a2d2766dd422f4541f612551531b96066 template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><b>observable</b> (Args &amp;&amp;... args)</td></tr>
+&lt;Strategy, Args&amp;&amp;...&gt;)</td></tr>
+<tr class="memitem:ac5cd7b0014c01ada1cc20ff24dc69e94 template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><b>observable</b> (Args &amp;&amp;... args)</td></tr>
 <tr class="memitem:a193b0e08c516912c04afd8379ec27182" id="r_a193b0e08c516912c04afd8379ec27182"><td class="memTemplParams" colspan="2">template&lt;constraint::observer_strategy&lt; Type &gt; ObserverStrategy&gt; </td></tr>
 <tr class="memitem:a193b0e08c516912c04afd8379ec27182 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a193b0e08c516912c04afd8379ec27182">subscribe</a> (observer&lt; Type, ObserverStrategy &gt; &amp;&amp;observer) const</td></tr>
 <tr class="memdesc:a193b0e08c516912c04afd8379ec27182"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subscribes passed observer to emissions from this observable.  <br /></td></tr>
@@ -275,7 +275,7 @@ template&lt;constraint::observer_strategy&lt; Type &gt; ObserverStrategy&gt; </d
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="group__disposables.html#ga310f07bbdbf66ad978e748209bfea420" title="Wrapper to keep &quot;composite&quot; disposable. Specialization of rpp::disposable_wrapper_impl.">composite_disposable_wrapper</a> is disposable to be able to dispose observer when it needed</dd></dl>
-<dl class="section user"><dt>Example</dt><dd><div class="fragment"><div class="line"><span class="keyword">auto</span> disposable = <a class="code hl_function" href="classrpp_1_1disposable__wrapper__impl.html#a677053a7d4cc81ab26dc7f740a6595e6">rpp::composite_disposable_wrapper::make</a>();</div>
+<dl class="section user"><dt>Example</dt><dd><div class="fragment"><div class="line"><span class="keyword">auto</span> disposable = <a class="code hl_function" href="classrpp_1_1disposable__wrapper__impl.html#ab68a7b015e54b75250197a35588b3caf">rpp::composite_disposable_wrapper::make</a>();</div>
 <div class="line"><a class="code hl_function" href="group__creational__operators.html#ga1edf47f176050dd414e28a1c0616b7c0">rpp::source::just</a>(1)</div>
 <div class="line">| <a class="code hl_function" href="group__utility__operators.html#ga41ef49dc75a3eadb0eb3fda7c3692c40">rpp::operators::repeat</a>()</div>
 <div class="line">| <a class="code hl_function" href="group__utility__operators.html#gace728cfbf71720901cb6f310edabf8b0">rpp::operators::subscribe_on</a>(<a class="code hl_class" href="classrpp_1_1schedulers_1_1new__thread.html">rpp::schedulers::new_thread</a>{})</div>
@@ -284,7 +284,7 @@ template&lt;constraint::observer_strategy&lt; Type &gt; ObserverStrategy&gt; </d
 <div class="line">std::this_thread::sleep_for(std::chrono::seconds(1));</div>
 <div class="line">disposable.dispose();</div>
 <div class="line">std::this_thread::sleep_for(std::chrono::seconds(1));</div>
-<div class="ttc" id="aclassrpp_1_1disposable__wrapper__impl_html_a677053a7d4cc81ab26dc7f740a6595e6"><div class="ttname"><a href="classrpp_1_1disposable__wrapper__impl.html#a677053a7d4cc81ab26dc7f740a6595e6">rpp::disposable_wrapper_impl&lt; interface_composite_disposable &gt;::make</a></div><div class="ttdeci">static disposable_wrapper_impl make(TArgs &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> disposable_wrapper.hpp:164</div></div>
+<div class="ttc" id="aclassrpp_1_1disposable__wrapper__impl_html_ab68a7b015e54b75250197a35588b3caf"><div class="ttname"><a href="classrpp_1_1disposable__wrapper__impl.html#ab68a7b015e54b75250197a35588b3caf">rpp::disposable_wrapper_impl&lt; interface_composite_disposable &gt;::make</a></div><div class="ttdeci">static disposable_wrapper_impl make(TArgs &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> disposable_wrapper.hpp:164</div></div>
 <div class="ttc" id="aclassrpp_1_1schedulers_1_1new__thread_html"><div class="ttname"><a href="classrpp_1_1schedulers_1_1new__thread.html">rpp::schedulers::new_thread</a></div><div class="ttdoc">Scheduler which schedules invoking of schedulables to another thread via queueing tasks with priority...</div><div class="ttdef"><b>Definition</b> new_thread.hpp:31</div></div>
 <div class="ttc" id="agroup__creational__operators_html_ga1edf47f176050dd414e28a1c0616b7c0"><div class="ttname"><a href="group__creational__operators.html#ga1edf47f176050dd414e28a1c0616b7c0">rpp::source::just</a></div><div class="ttdeci">auto just(const TScheduler &amp;scheduler, T &amp;&amp;item, Ts &amp;&amp;... items)</div><div class="ttdoc">Creates rpp::observable that emits a particular items and completes.</div><div class="ttdef"><b>Definition</b> from.hpp:201</div></div>
 <div class="ttc" id="agroup__observers_html_gae17f62f64102925f4cd2eb29c4c27028"><div class="ttname"><a href="group__observers.html#gae17f62f64102925f4cd2eb29c4c27028">rpp::make_lambda_observer</a></div><div class="ttdeci">auto make_lambda_observer(OnNext &amp;&amp;on_next, OnError &amp;&amp;on_error={}, OnCompleted &amp;&amp;on_completed={}) -&gt; lambda_observer&lt; Type, std::decay_t&lt; OnNext &gt;, std::decay_t&lt; OnError &gt;, std::decay_t&lt; OnCompleted &gt; &gt;</div><div class="ttdoc">Constructs observer specialized with passed callbacks. Most easiesest way to construct observer &quot;on t...</div><div class="ttdef"><b>Definition</b> lambda_observer.hpp:51</div></div>
@@ -387,7 +387,7 @@ template&lt;std::invocable&lt; Type &gt; OnNext, std::invocable&lt;&gt; OnComple
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="group__disposables.html#ga310f07bbdbf66ad978e748209bfea420" title="Wrapper to keep &quot;composite&quot; disposable. Specialization of rpp::disposable_wrapper_impl.">composite_disposable_wrapper</a> is disposable to be able to dispose observer when it needed</dd></dl>
-<dl class="section user"><dt>Example</dt><dd><div class="fragment"><div class="line"><span class="keyword">auto</span> disposable = <a class="code hl_function" href="classrpp_1_1disposable__wrapper__impl.html#a677053a7d4cc81ab26dc7f740a6595e6">rpp::composite_disposable_wrapper::make</a>();</div>
+<dl class="section user"><dt>Example</dt><dd><div class="fragment"><div class="line"><span class="keyword">auto</span> disposable = <a class="code hl_function" href="classrpp_1_1disposable__wrapper__impl.html#ab68a7b015e54b75250197a35588b3caf">rpp::composite_disposable_wrapper::make</a>();</div>
 <div class="line"><a class="code hl_function" href="group__creational__operators.html#ga1edf47f176050dd414e28a1c0616b7c0">rpp::source::just</a>(1)</div>
 <div class="line">| <a class="code hl_function" href="group__utility__operators.html#ga41ef49dc75a3eadb0eb3fda7c3692c40">rpp::operators::repeat</a>()</div>
 <div class="line">| <a class="code hl_function" href="group__utility__operators.html#gace728cfbf71720901cb6f310edabf8b0">rpp::operators::subscribe_on</a>(<a class="code hl_class" href="classrpp_1_1schedulers_1_1new__thread.html">rpp::schedulers::new_thread</a>{})</div>
@@ -453,7 +453,7 @@ template&lt;std::invocable&lt; Type &gt; OnNext, std::invocable&lt; const std::e
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="group__disposables.html#ga310f07bbdbf66ad978e748209bfea420" title="Wrapper to keep &quot;composite&quot; disposable. Specialization of rpp::disposable_wrapper_impl.">composite_disposable_wrapper</a> is disposable to be able to dispose observer when it needed</dd></dl>
-<dl class="section user"><dt>Example</dt><dd><div class="fragment"><div class="line"><span class="keyword">auto</span> disposable = <a class="code hl_function" href="classrpp_1_1disposable__wrapper__impl.html#a677053a7d4cc81ab26dc7f740a6595e6">rpp::composite_disposable_wrapper::make</a>();</div>
+<dl class="section user"><dt>Example</dt><dd><div class="fragment"><div class="line"><span class="keyword">auto</span> disposable = <a class="code hl_function" href="classrpp_1_1disposable__wrapper__impl.html#ab68a7b015e54b75250197a35588b3caf">rpp::composite_disposable_wrapper::make</a>();</div>
 <div class="line"><a class="code hl_function" href="group__creational__operators.html#ga1edf47f176050dd414e28a1c0616b7c0">rpp::source::just</a>(1)</div>
 <div class="line">| <a class="code hl_function" href="group__utility__operators.html#ga41ef49dc75a3eadb0eb3fda7c3692c40">rpp::operators::repeat</a>()</div>
 <div class="line">| <a class="code hl_function" href="group__utility__operators.html#gace728cfbf71720901cb6f310edabf8b0">rpp::operators::subscribe_on</a>(<a class="code hl_class" href="classrpp_1_1schedulers_1_1new__thread.html">rpp::schedulers::new_thread</a>{})</div>
