@@ -19,11 +19,18 @@
 #include <rpp/schedulers/details/worker.hpp>
 #include <rpp/utils/functors.hpp>
 
+#include <atomic>
+#include <functional>
+#include <optional>
+
 namespace rpp::schedulers
 {
     /**
      * @brief scheduler which schedules execution via queueing tasks, but execution of tasks should be manually dispatched
      * @warning you need manually dispatch events for this scheduler in some thread.
+     *
+     * @details To dispatch from an event loop that sleeps while no task is due (for example a UI message loop), set a callback with
+     * `set_on_earliest_task_changed` and use `next_time_point` to know when to wake up.
      *
      * @ingroup schedulers
      */
@@ -42,11 +49,31 @@ namespace rpp::schedulers
                 if (is_disposed())
                     return;
 
+                bool is_earliest{};
                 {
                     std::lock_guard lock{m_mutex};
+                    is_earliest = m_has_on_earliest_task_changed.load(std::memory_order_acquire) && (m_queue.is_empty() || timepoint < m_queue.top()->get_timepoint());
                     m_queue.emplace(timepoint, std::forward<Args>(args)...);
                 }
                 m_cv.notify_one();
+
+                if (is_earliest)
+                    notify_earliest_task_changed();
+            }
+
+            void set_on_earliest_task_changed(std::function<void()> callback)
+            {
+                std::lock_guard lock{m_on_earliest_task_changed_mutex};
+                m_has_on_earliest_task_changed.store(static_cast<bool>(callback), std::memory_order_release);
+                m_on_earliest_task_changed = std::move(callback);
+            }
+
+            std::optional<time_point> next_time_point()
+            {
+                std::lock_guard lock{m_mutex};
+                if (m_queue.is_empty())
+                    return std::nullopt;
+                return m_queue.top()->get_timepoint();
             }
 
             std::shared_ptr<details::schedulable_base> pop(bool wait)
@@ -89,6 +116,13 @@ namespace rpp::schedulers
             }
 
         private:
+            void notify_earliest_task_changed()
+            {
+                std::lock_guard lock{m_on_earliest_task_changed_mutex};
+                if (m_on_earliest_task_changed)
+                    m_on_earliest_task_changed();
+            }
+
             bool is_any_ready_schedulable_unsafe(time_point now = worker_strategy::now()) const
             {
                 return !m_queue.is_empty() && (m_queue.top()->is_disposed() || m_queue.top()->get_timepoint() <= now);
@@ -108,6 +142,10 @@ namespace rpp::schedulers
             details::schedulables_queue<worker_strategy> m_queue{};
 
             std::condition_variable m_cv{};
+
+            std::mutex            m_on_earliest_task_changed_mutex{};
+            std::function<void()> m_on_earliest_task_changed{};
+            std::atomic_bool      m_has_on_earliest_task_changed{};
         };
 
         class worker_strategy
@@ -155,6 +193,29 @@ namespace rpp::schedulers
         rpp::schedulers::worker<worker_strategy> create_worker() const
         {
             return rpp::schedulers::worker<worker_strategy>{m_state};
+        }
+
+        /**
+         * @brief Sets the callback that is called after a task is scheduled that is due before every other scheduled task, also when no
+         * other task was scheduled. A task that a dispatch schedules again counts too.
+         *
+         * @details The callback runs on the thread that schedules the task, after the task is queued and outside the lock of the queue,
+         * so it can wake up the thread that dispatches. It must not schedule to this run_loop nor set the callback. After this function
+         * returns, the previous callback is not running and is not called anymore. A task that another thread schedules while this
+         * function runs may not be reported, so check `next_time_point` after setting the callback. An empty function removes the
+         * callback.
+         */
+        void set_on_earliest_task_changed(std::function<void()> callback) const
+        {
+            m_state->set_on_earliest_task_changed(std::move(callback));
+        }
+
+        /**
+         * @brief Time point of the earliest scheduled task, or `std::nullopt` when no task is scheduled.
+         */
+        std::optional<time_point> next_time_point() const
+        {
+            return m_state->next_time_point();
         }
 
     private:

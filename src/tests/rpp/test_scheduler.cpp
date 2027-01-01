@@ -937,6 +937,132 @@ TEST_CASE("run_loop scheduler dispatches tasks only manually")
     }
 }
 
+TEST_CASE("run_loop scheduler reports the earliest task")
+{
+    auto scheduler = rpp::schedulers::run_loop{};
+    auto worker    = scheduler.create_worker();
+    auto obs       = mock_observer_strategy<int>{}.get_observer().as_dynamic();
+
+    size_t     calls{};
+    const auto task = [](const auto&) -> rpp::schedulers::optional_delay_from_now {
+        return {};
+    };
+
+    SUBCASE("no callback and no task")
+    {
+        CHECK(scheduler.next_time_point() == std::nullopt);
+    }
+
+    SUBCASE("no callback")
+    {
+        worker.schedule(std::chrono::hours{1}, task, obs);
+
+        SUBCASE("next_time_point is the time point of the task")
+        {
+            CHECK(scheduler.next_time_point() > rpp::schedulers::clock_type::now());
+            CHECK(scheduler.is_any_ready_schedulable() == false);
+        }
+    }
+
+    SUBCASE("callback set")
+    {
+        scheduler.set_on_earliest_task_changed([&calls] { ++calls; });
+
+        SUBCASE("first task is the earliest")
+        {
+            worker.schedule(std::chrono::hours{2}, task, obs);
+            CHECK(calls == 1);
+
+            SUBCASE("later task does not change the earliest")
+            {
+                worker.schedule(std::chrono::hours{3}, task, obs);
+                CHECK(calls == 1);
+            }
+            SUBCASE("earlier task changes the earliest")
+            {
+                const auto before = scheduler.next_time_point();
+                worker.schedule(std::chrono::hours{1}, task, obs);
+                CHECK(calls == 2);
+                CHECK(scheduler.next_time_point() < before);
+            }
+        }
+
+        SUBCASE("callback runs on the thread that schedules")
+        {
+            std::thread::id callback_thread{};
+            scheduler.set_on_earliest_task_changed([&callback_thread] { callback_thread = std::this_thread::get_id(); });
+
+            std::thread::id scheduling_thread{};
+            std::thread{[&] {
+                scheduling_thread = std::this_thread::get_id();
+                worker.schedule(task, obs);
+            }}.join();
+
+            CHECK(callback_thread == scheduling_thread);
+            CHECK(calls == 0);
+        }
+
+        SUBCASE("callback runs outside the lock of the queue")
+        {
+            std::future<bool>  read_by_other_thread{};
+            std::future_status status_in_callback{};
+            scheduler.set_on_earliest_task_changed([&] {
+                read_by_other_thread = std::async(std::launch::async, [&scheduler] { return scheduler.next_time_point().has_value(); });
+                status_in_callback   = read_by_other_thread.wait_for(std::chrono::seconds{5});
+            });
+
+            worker.schedule(task, obs);
+
+            CHECK(status_in_callback == std::future_status::ready);
+            CHECK(read_by_other_thread.get());
+        }
+
+        SUBCASE("setting the callback waits for the callback that runs")
+        {
+            std::promise<void> entered{};
+            std::promise<void> release{};
+            auto               released = release.get_future();
+            scheduler.set_on_earliest_task_changed([&entered, &released] {
+                entered.set_value();
+                released.wait();
+            });
+
+            std::thread scheduling{[&] { worker.schedule(task, obs); }};
+            entered.get_future().wait();
+            auto setter = std::async(std::launch::async, [&scheduler] { scheduler.set_on_earliest_task_changed({}); });
+
+            CHECK(setter.wait_for(std::chrono::milliseconds{100}) == std::future_status::timeout);
+
+            release.set_value();
+            setter.wait();
+            scheduling.join();
+        }
+
+        SUBCASE("recurring task that is scheduled again by dispatch is reported")
+        {
+            size_t runs{};
+            worker.schedule([&runs](const auto&) -> rpp::schedulers::optional_delay_from_now {
+                if (++runs == 1)
+                    return rpp::schedulers::optional_delay_from_now{std::chrono::hours{1}};
+                return {};
+            },
+                            obs);
+            CHECK(calls == 1);
+
+            scheduler.dispatch_if_ready();
+            CHECK(runs == 1);
+            CHECK(calls == 2);
+        }
+
+        SUBCASE("removed callback is not called")
+        {
+            scheduler.set_on_earliest_task_changed({});
+            worker.schedule(task, obs);
+            CHECK(calls == 0);
+        }
+    }
+}
+
 TEST_CASE("different delaying strategies")
 {
     rpp::schedulers::test_scheduler scheduler{};
